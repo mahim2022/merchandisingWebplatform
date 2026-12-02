@@ -66,6 +66,35 @@ export default function WovenApparelManufacturerUsaPage() {
             schedule before placing an order. Minimum quantities, costs and timing depend on the agreed specification and factory.
           </p>
 
+          <h2 className="mb-4 mt-10">U.S. Labels and Testing to Confirm Before Sampling</h2>
+          <p className="text-muted-foreground">
+            For general wearing apparel destined for the U.S., agree on label artwork and a testing plan with your
+            importer before approving samples. Include these decisions in the tech pack so the sample can be checked
+            against the same requirements as the production order.
+          </p>
+          <ul className="mt-4 list-disc space-y-2 pl-6 text-muted-foreground">
+            <li>
+              Confirm fiber content, country of origin and the identity of the responsible business for the label.
+              Agree on care instructions and label placement for the garment.
+              See the{" "}
+              <a className="font-medium underline" href="https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling">
+                FTC apparel labeling guidance
+              </a>{" "}
+              and{" "}
+              <a className="font-medium underline" href="https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods-text">
+                Care Labeling Rule
+              </a>.
+            </li>
+            <li>
+              Ask your importer to confirm the applicable flammability standard, whether the fabrics qualify for a testing
+              exemption, and who will arrange any required tests and retain reports or exemption records.
+              See the{" "}
+              <a className="font-medium underline" href="https://www.cpsc.gov/FAQ/Clothing">
+                CPSC guidance on general wearing apparel
+              </a>.
+            </li>
+          </ul>
+
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             <Link href="/usa-canada-apparel-sourcing" className="rounded-xl border border-border bg-background p-4 text-sm font-medium text-foreground hover:bg-accent">
               Explore USA and Canada sourcing support
