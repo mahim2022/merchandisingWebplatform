@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CTAButton from "@/components/ui/CTAButton";
-import { buildBreadcrumbSchema, buildFaqSchema, buildPageMetadata } from "@/lib/seo";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Low MOQ Clothing Manufacturer for Small-Batch Apparel",
   description:
-    "SourceLoom supports small-batch apparel launches with practical MOQ planning, transparent timelines, and quality controls that scale into repeat production.",
+    "Planning a small apparel run? See what to include in a SourceLoom quote request and what to ask about garment, fabric and trim minimums.",
   path: "/low-moq-clothing-manufacturer",
   keywords: [
     "low moq clothing manufacturer",
@@ -20,41 +20,12 @@ const breadcrumbSchema = buildBreadcrumbSchema({
   path: "/low-moq-clothing-manufacturer",
 });
 
-const faqSchema = buildFaqSchema({
-  questions: [
-    {
-      question: "Who is low MOQ manufacturing for?",
-      answer:
-        "It is best for emerging brands, capsule launches, and teams testing new categories before scaling up.",
-    },
-    {
-      question: "How do you handle small batch orders?",
-      answer:
-        "We use style-level MOQ guidance, sampling-first planning, and capacity checks to keep small batch orders practical.",
-    },
-    {
-      question: "Can low MOQ orders scale later?",
-      answer:
-        "Yes. We plan production so repeat and scale-up orders can be scheduled once the product proves out in market.",
-    },
-    {
-      question: "Will I get timeline guidance before ordering?",
-      answer:
-        "Yes. We provide transparent timeline guidance during the evaluation phase so launch planning is realistic.",
-    },
-  ],
-});
-
 export default function LowMoqClothingManufacturerPage() {
   return (
     <div>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <section className="section-container gradient-hero">
         <div className="mx-auto max-w-3xl text-center">
@@ -81,6 +52,36 @@ export default function LowMoqClothingManufacturerPage() {
             <li>Sampling-first approach to reduce rework risk</li>
             <li>Capacity planning for repeat and scale-up orders</li>
           </ul>
+
+          <h2 className="mb-4 mt-10">
+            What to Include in a Small-Batch Quote Request
+          </h2>
+          <ul className="list-disc space-y-2 pl-6 text-muted-foreground">
+            <li>
+              <strong>Product:</strong> Share a tech pack or reference images
+              with a description of each style.
+            </li>
+            <li>
+              <strong>Quantities:</strong> List units by style and colour,
+              with the size breakdown for each colour.
+            </li>
+            <li>
+              <strong>Materials:</strong> Say whether stock fabric works or
+              you need custom dyeing or printing. Include trim, label and
+              packaging specifications.
+            </li>
+            <li>
+              <strong>Sampling and delivery:</strong> List the samples and
+              approvals you need, the shipping destination and your target
+              delivery date.
+            </li>
+          </ul>
+          <p className="mt-4 text-muted-foreground">
+            Ask which minimum order quantity drives the quote: finished
+            garments, fabric, trims or packaging. Confirm whether sampling
+            and setup fees are separate, who pays for and keeps surplus
+            materials, and which minimums and fees apply to repeat orders.
+          </p>
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <CTAButton href="/inquiry" size="lg">
