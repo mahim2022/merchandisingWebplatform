@@ -1,15 +1,16 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
+import Link from "next/link";
 import CapabilityTable from "@/components/ui/CapabilityTable";
-import CTAButton from "@/components/ui/CTAButton";
+import { buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { buildBreadcrumbSchema, buildFaqSchema, buildPageMetadata } from "@/lib/seo";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { ShieldCheck, Search, Eye, ClipboardCheck } from "lucide-react";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Apparel Quality Control, QC & AQL Inspection",
+  title: "Garment Quality Control, AQL Inspection & Sorting",
   description:
-    "SourceLoom explains raw material checks, inline QC, AQL inspection standards, and defect handling before shipment.",
+    "Plan apparel inspections in Bangladesh. See what to check before cutting, how AQL sampling works and when to sort, rework and reinspect garments.",
   path: "/quality",
   keywords: [
     "garment quality control",
@@ -19,33 +20,8 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 const breadcrumbSchema = buildBreadcrumbSchema({
-  title: "Apparel Quality Control, QC & AQL Inspection",
+  title: "Garment Quality Control, AQL Inspection & Sorting",
   path: "/quality",
-});
-
-const faqSchema = buildFaqSchema({
-  questions: [
-    {
-      question: "How do you inspect raw materials?",
-      answer:
-        "Raw materials are checked using a 4-point fabric inspection system, along with color, GSM, shrinkage, dimensional stability, and color fastness tests.",
-    },
-    {
-      question: "What quality checkpoints are used during production?",
-      answer:
-        "We use inline QC checkpoints for pattern, cutting, sewing, measurements, and finishing so defects are caught early.",
-    },
-    {
-      question: "What AQL standards do you follow?",
-      answer:
-        "Our final inspection follows AQL 2.5 for major defects and AQL 4.0 for minor defects, with critical defects held at zero tolerance.",
-    },
-    {
-      question: "Do you allow third-party inspections?",
-      answer:
-        "Yes. Third-party audits and inspections are welcome, and defect handling follows a rework protocol before shipment.",
-    },
-  ],
 });
 
 export default function QualityPage() {
@@ -68,7 +44,7 @@ export default function QualityPage() {
   ];
 
   const aqlLevels = [
-    ["Critical Defects", "0", "Safety issues, unwearable"],
+    ["Critical Defects", "Zero acceptance", "Safety issues"],
     ["Major Defects", "2.5", "Significant quality issues"],
     ["Minor Defects", "4.0", "Cosmetic/aesthetic issues"],
   ];
@@ -79,20 +55,21 @@ export default function QualityPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
       {/* Hero Section */}
       <section className="section-container gradient-hero">
-        <div className="mx-auto max-w-3xl text-center">
+        <div className="relative z-10 mx-auto max-w-3xl text-center">
           <ShieldCheck className="h-16 w-16 text-primary mx-auto mb-6" />
-          <h1 className="mb-6">Quality Control Process</h1>
+          <h1 className="mb-6 text-balance text-4xl sm:text-5xl lg:text-6xl">Garment Quality Control in Bangladesh</h1>
           <p className="text-lg text-muted-foreground">
-            Multi-stage quality assurance from raw material inspection to final
-            audit. Transparent QC protocols aligned with international AQL
-            standards.
+            Planning an apparel order? Agree on measurements, defect categories and
+            inspection requirements with the factory before production. Use this
+            guide to build a quality plan around your approved sample.
           </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm font-semibold underline underline-offset-4">
+            <a href="#final-inspection">AQL sampling</a>
+            <a href="#sorting">Sorting and rework</a>
+            <Link href="/inquiry">Discuss your inspection brief</Link>
+          </div>
         </div>
       </section>
 
@@ -133,8 +110,8 @@ export default function QualityPage() {
             </CardHeader>
             <CardContent>
               <p className="text-sm text-muted-foreground">
-                AQL 2.5/4.0 inspection of finished garments. Detailed defect
-                reporting. Third-party audit coordination.
+                Check a sample of finished garments against the agreed criteria.
+                Record defects and decide whether to release or hold the lot.
               </p>
             </CardContent>
           </Card>
@@ -148,7 +125,7 @@ export default function QualityPage() {
           <CardHeader>
             <CardTitle>Pre-Production Material Checks</CardTitle>
             <p className="text-sm text-muted-foreground mt-2">
-              All materials inspected and tested before cutting authorization
+              Example checks and frequencies. Confirm the methods, coverage and pass criteria for each order.
             </p>
           </CardHeader>
           <CardContent>
@@ -170,9 +147,9 @@ export default function QualityPage() {
                   Defect Scoring:
                 </h4>
                 <ul className="space-y-1 ml-4">
-                  <li>• 0-3 inches defect = 1 point</li>
-                  <li>• 3-6 inches defect = 2 points</li>
-                  <li>• 6-9 inches defect = 3 points</li>
+                  <li>• Up to 3 inches = 1 point</li>
+                  <li>• Over 3 through 6 inches = 2 points</li>
+                  <li>• Over 6 through 9 inches = 3 points</li>
                   <li>• Over 9 inches defect = 4 points</li>
                 </ul>
               </div>
@@ -181,9 +158,9 @@ export default function QualityPage() {
                   Acceptance Criteria:
                 </h4>
                 <p>
-                  Total points should not exceed 40 per 100 square yards of
-                  fabric. Rolls exceeding this limit are rejected or negotiated
-                  for downgrade.
+                  Set a limit with the mill before inspection. For example, if
+                  the agreed limit is 40 points per 100 square yards, flag rolls
+                  above that limit for rejection or a downgrade decision.
                 </p>
               </div>
             </div>
@@ -198,7 +175,7 @@ export default function QualityPage() {
           <CardHeader>
             <CardTitle>Production Stage Checkpoints</CardTitle>
             <p className="text-sm text-muted-foreground mt-2">
-              Quality verification at critical operations during manufacturing
+              Example schedule for one production line. Agree on the frequency for each operation and style.
             </p>
           </CardHeader>
           <CardContent>
@@ -260,7 +237,7 @@ export default function QualityPage() {
             </CardHeader>
             <CardContent>
               <p className="text-sm text-muted-foreground mb-4">
-                Immediate response to quality issues:
+                Possible responses to a quality issue include:
               </p>
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li>• Production line halt if critical defect found</li>
@@ -276,18 +253,27 @@ export default function QualityPage() {
       </section>
 
       {/* Final Inspection & AQL */}
-      <section className="section-container pattern-dots">
-        <h2 className="mb-8">Final Inspection & AQL Standards</h2>
+      <section id="final-inspection" className="section-container scroll-mt-20 pattern-dots">
+        <h2 className="mb-4">How AQL sampling works at final inspection</h2>
+        <p className="mb-6 max-w-3xl leading-7 text-muted-foreground">
+          An acceptance quality limit (AQL) helps buyers and factories choose a
+          sampling plan. Agree on the lot size, inspection level, sample size and
+          acceptance and rejection counts for each defect category. An AQL of
+          2.5 does not give a factory permission to ship 2.5% defective garments. See the{" "}
+          <a className="font-medium underline" href="https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc22.htm">
+            NIST guide to lot acceptance sampling
+          </a>.
+        </p>
         <Card>
           <CardHeader>
-            <CardTitle>AQL Inspection Levels</CardTitle>
+            <CardTitle>Example defect criteria</CardTitle>
             <p className="text-sm text-muted-foreground mt-2">
-              Standard acceptance quality limits applied to finished garments
+              Confirm the classification of each defect against the buyer’s specification.
             </p>
           </CardHeader>
           <CardContent>
             <CapabilityTable
-              headers={["Defect Category", "AQL Level", "Description"]}
+              headers={["Defect Category", "Example requirement", "Description"]}
               rows={aqlLevels}
             />
           </CardContent>
@@ -296,7 +282,7 @@ export default function QualityPage() {
         <div className="mt-6 grid gap-6 md:grid-cols-2">
           <Card>
             <CardHeader>
-              <CardTitle>Critical Defects (AQL 0)</CardTitle>
+              <CardTitle>Critical Defects (Zero Acceptance)</CardTitle>
             </CardHeader>
             <CardContent>
               <p className="text-sm text-muted-foreground mb-4">
@@ -307,8 +293,6 @@ export default function QualityPage() {
                 <li>• Needle or metal contamination</li>
                 <li>• Broken or unsafe fasteners</li>
                 <li>• Chemical stains or odor</li>
-                <li>• Holes or tears</li>
-                <li>• Wrong size or style shipped</li>
               </ul>
             </CardContent>
           </Card>
@@ -322,7 +306,7 @@ export default function QualityPage() {
                 Significant quality issues affecting functionality or aesthetics:
               </p>
               <ul className="space-y-1 text-sm text-muted-foreground">
-                <li>• Measurement deviation beyond tolerance (±5%)</li>
+                <li>• Measurements outside the agreed tolerance</li>
                 <li>• Seam puckering or open seams</li>
                 <li>• Visible color shading between panels</li>
                 <li>• Skip stitches or irregular stitching</li>
@@ -359,8 +343,29 @@ export default function QualityPage() {
       </section>
 
       {/* Defect Handling & Rework */}
-      <section className="section-container gradient-subtle">
-        <h2 className="mb-8">Defect Handling & Rework Policy</h2>
+      <section id="sorting" className="section-container scroll-mt-20 gradient-subtle">
+        <h2 className="mb-4">When does a garment order need sorting?</h2>
+        <div className="mb-8 max-w-3xl space-y-4 leading-7 text-muted-foreground">
+          <p>
+            A sample inspection helps you decide whether to accept a lot. Sorting
+            separates affected pieces from the rest. If a sample fails, hold
+            the lot and agree with the factory which cartons, sizes or production
+            batches need a piece-by-piece check.
+          </p>
+          <p>
+            For example, if a jacket sample has the wrong zipper, trace the trim
+            batch and identify every style that used it. Separate the affected
+            jackets, agree on a repair, then check the replacement zippers against
+            the approved sample. Record how many pieces passed, needed rework or
+            were rejected before deciding whether to release the shipment.
+          </p>
+          <p>
+            For a new style, include hardware references and construction details in your{" "}
+            <Link className="font-medium underline" href="/woven-apparel-manufacturer-usa">
+              woven garment brief
+            </Link>.
+          </p>
+        </div>
         <div className="grid gap-6 md:grid-cols-2">
           <Card>
             <CardHeader>
@@ -413,11 +418,11 @@ export default function QualityPage() {
 
           <Card>
             <CardHeader>
-              <CardTitle>Buyer Notification Policy</CardTitle>
+              <CardTitle>Example buyer reporting schedule</CardTitle>
             </CardHeader>
             <CardContent>
               <p className="text-sm text-muted-foreground mb-4">
-                Transparent communication on quality issues:
+                Agree on who receives each report and when, including any third-party inspector.
               </p>
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li>
@@ -438,8 +443,8 @@ export default function QualityPage() {
                 </li>
               </ul>
               <p className="mt-4 text-sm text-muted-foreground">
-                Buyers may appoint third-party inspection agencies at any stage.
-                We provide full cooperation and documentation.
+                Confirm third-party access, the reporting format and who can authorize
+                shipment before booking an inspection.
               </p>
             </CardContent>
           </Card>
@@ -448,16 +453,16 @@ export default function QualityPage() {
 
       {/* CTA Section */}
       <section className="section-container">
-        <div className="mx-auto max-w-3xl text-center rounded-lg border border-border bg-card p-12 shadow-sm">
-          <h2 className="mb-4">Quality Assurance You Can Trust</h2>
+        <div className="mx-auto max-w-3xl text-center rounded-lg border border-border bg-card p-6 sm:p-12 shadow-sm">
+          <h2 className="mb-4">Plan inspections for your apparel order</h2>
           <p className="text-lg text-muted-foreground mb-8">
-            Our multi-stage QC process ensures consistent quality aligned with
-            international standards. Request a detailed quality manual with your
-            inquiry.
+            Send SourceLoom your product specifications, order quantity, destination
+            and shipping date. Include measurement tolerances, defect photos or
+            your inspection manual so we can review the scope with the factory.
           </p>
-          <CTAButton href="/inquiry" size="lg">
-            Request Production Evaluation
-          </CTAButton>
+          <Link href="/inquiry" className={buttonVariants({ size: "lg" })}>
+            Discuss quality checks
+          </Link>
         </div>
       </section>
     </div>

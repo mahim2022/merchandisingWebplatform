@@ -2,7 +2,8 @@ import type { MetadataRoute } from "next";
 import { getSiteUrl } from "@/lib/seo";
 import { getBlogPosts } from "@/lib/blog";
 
-const pages = [
+// Only set lastModified for dated content changes. A rebuild is not a revision.
+const pages: { path: string; lastModified?: string }[] = [
   {
     path: "",
   },
@@ -29,15 +30,18 @@ const pages = [
   },
   {
     path: "/low-moq-clothing-manufacturer",
+    lastModified: "2026-12-09",
   },
   {
     path: "/quality",
+    lastModified: "2026-12-15",
   },
   {
     path: "/usa-canada-apparel-sourcing",
   },
   {
     path: "/woven-apparel-manufacturer-usa",
+    lastModified: "2026-12-15",
   },
   {
     path: "/wrap-bsci-compliant-factory",
@@ -48,18 +52,19 @@ const pages = [
   {
     path: "/blog",
   },
-] as const;
+];
 
 const blogPages = getBlogPosts().map((post) => ({
   path: `/blog/${post.slug}`,
+  lastModified: post.updatedAt >= post.publishedAt ? post.updatedAt : undefined,
 }));
-
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = getSiteUrl();
 
-  return [...pages, ...blogPages].map(({ path: pagePath }) => ({
+  return [...pages, ...blogPages].map(({ path: pagePath, lastModified }) => ({
     url: new URL(pagePath || "/", siteUrl).toString(),
+    lastModified,
     changeFrequency:
       pagePath === "" ? "weekly" : pagePath.startsWith("/blog") ? "weekly" : "monthly",
     priority: pagePath === "" ? 1 : 0.8,

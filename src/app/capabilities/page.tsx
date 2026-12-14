@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import Link from "next/link";
 import CapabilityTable from "@/components/ui/CapabilityTable";
 import CTAButton from "@/components/ui/CTAButton";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -189,6 +190,13 @@ export default function CapabilitiesPage() {
               headers={["Fabric Type", "GSM Range", "Common Applications", "MOQ"]}
               rows={wovenFabrics}
             />
+            <p className="mt-4 text-sm leading-6 text-muted-foreground">
+              Confirm minimums for your fabric, color and trim choices before ordering. See{" "}
+              <Link className="font-medium underline" href="/woven-apparel-manufacturer-usa">
+                what to specify for woven shirts, pants and jackets
+              </Link>{" "}
+              when requesting a quote.
+            </p>
           </CardContent>
         </Card>
 

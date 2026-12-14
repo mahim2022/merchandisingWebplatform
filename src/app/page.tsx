@@ -326,15 +326,15 @@ export default function Home() {
                 <li>• Shirts, pants, jackets, workwear</li>
                 <li>• Twill, poplin, canvas, oxford</li>
                 <li>• GSM 100-280</li>
-                <li>• MOQ: 800 pcs/style/color</li>
+                <li>• Minimums by style, color and fabric</li>
               </ul>
               <CTAButton
-                href="/capabilities#woven"
+                href="/woven-apparel-manufacturer-usa"
                 variant="outline"
                 size="sm"
                 className="mt-6 w-full"
               >
-                View Woven Capabilities
+                Explore OEM Woven Sourcing
               </CTAButton>
             </CardContent>
             </Card>
@@ -459,7 +459,7 @@ export default function Home() {
                 Review raw material checks, inline QC, and AQL inspection steps.
               </p>
               <Link href="/quality" className="mt-4 inline-flex text-sm font-semibold text-primary hover:underline">
-                Open quality page
+                Review garment inspection steps
               </Link>
             </CardContent>
           </Card>

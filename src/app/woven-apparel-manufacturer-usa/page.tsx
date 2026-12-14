@@ -1,23 +1,23 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import CTAButton from "@/components/ui/CTAButton";
+import { buttonVariants } from "@/components/ui/button";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Woven Apparel Sourcing for US Brands",
+  title: "OEM Woven Apparel Sourcing in Bangladesh",
   description:
-    "Explore Bangladesh woven apparel sourcing for US brands, from an OEM buyer brief and sample review to order-specific production planning.",
+    "Source woven shirts, pants and jackets from Bangladesh for your U.S. brand. See which fabrics, samples and quantities to specify for an OEM quote.",
   path: "/woven-apparel-manufacturer-usa",
   keywords: [
-    "woven apparel manufacturer usa",
+    "OEM woven apparel sourcing in Bangladesh",
     "woven shirt and pants supplier",
     "workwear manufacturer for brands",
-    "USA woven garment supplier",
+    "woven outerwear manufacturing",
   ],
 });
 
 const breadcrumbSchema = buildBreadcrumbSchema({
-  title: "Woven Apparel Sourcing for US Brands",
+  title: "OEM Woven Apparel Sourcing in Bangladesh",
   path: "/woven-apparel-manufacturer-usa",
 });
 
@@ -29,31 +29,48 @@ export default function WovenApparelManufacturerUsaPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <section className="section-container gradient-hero">
-        <div className="mx-auto max-w-3xl text-center">
-          <h1 className="mb-6">Woven Apparel Sourcing for US Brands</h1>
+        <div className="relative z-10 mx-auto max-w-3xl text-center">
+          <h1 className="mb-6 text-balance text-4xl sm:text-5xl lg:text-6xl">OEM Woven Apparel Sourcing in Bangladesh</h1>
           <p className="text-lg text-muted-foreground">
-            SourceLoom helps U.S. buyers develop and source woven garments through manufacturing relationships in Bangladesh.
-            Product fit, quantities and delivery terms are assessed for each order.
+            SourceLoom helps U.S. brands find a woven apparel manufacturer in Bangladesh for their own designs.
+            Send your shirt, pants or jacket specifications so we can assess fabric options, factory fit and order quantities.
           </p>
+          <Link href="/inquiry" className={buttonVariants({ size: "lg", className: "mt-6" })}>
+            Discuss a woven order
+          </Link>
         </div>
       </section>
 
       <section className="section-container">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-4">Woven Product Scope</h2>
-          <ul className="space-y-2 text-muted-foreground list-disc pl-6">
-            <li>Woven shirts, trousers, jackets, uniforms, and workwear</li>
-            <li>Poplin, twill, canvas, oxford, and chambray experience</li>
-            <li>MOQ and lead times aligned to style complexity</li>
-            <li>Pre-production clarification for trims and packaging details</li>
-          </ul>
-
-          <h2 className="mb-4 mt-10">Execution Model</h2>
-          <ul className="space-y-2 text-muted-foreground list-disc pl-6">
-            <li>Development sample and PP sample checkpoints</li>
-            <li>Inline quality controls across key operations</li>
-            <li>Final inspection before shipment handover</li>
-          </ul>
+          <h2 className="mb-4">What to specify for each garment</h2>
+          <p className="mb-6 text-muted-foreground">
+            Ask each factory to quote the same fabric, construction and finishing details. Use the
+            first sample to check the features that matter most for your style.
+          </p>
+          <dl className="divide-y divide-border rounded-xl border border-border bg-card px-6">
+            <div className="grid gap-2 py-5 sm:grid-cols-3">
+              <dt className="font-semibold">Woven shirts</dt>
+              <dd className="leading-7 text-muted-foreground sm:col-span-2">
+                For poplin, Oxford or chambray, specify fabric weight, collar stiffness and cuff construction.
+                For checks or stripes, mark where the pattern should line up across the pocket and placket.
+              </dd>
+            </div>
+            <div className="grid gap-2 py-5 sm:grid-cols-3">
+              <dt className="font-semibold">Pants and workwear</dt>
+              <dd className="leading-7 text-muted-foreground sm:col-span-2">
+                For twill trousers or canvas uniforms, include the rise, inseam and pocket dimensions.
+                Mark stress points that need reinforcement and specify the wash before checking fit.
+              </dd>
+            </div>
+            <div className="grid gap-2 py-5 sm:grid-cols-3">
+              <dt className="font-semibold">Jackets and woven outerwear</dt>
+              <dd className="leading-7 text-muted-foreground sm:col-span-2">
+                List the shell, lining, fasteners and any finish separately. For a lined jacket, check
+                sleeve movement over the intended layers. Agree on test methods and target results for any performance claim.
+              </dd>
+            </div>
+          </dl>
 
           <h2 className="mb-4 mt-10">What to Include in an OEM Woven Apparel Brief</h2>
           <p className="text-muted-foreground">
@@ -62,8 +79,15 @@ export default function WovenApparelManufacturerUsaPage() {
             quantities by style and colour, destination and target delivery date so the production route can be assessed.
           </p>
           <p className="mt-4 text-muted-foreground">
-            Discuss fabric and construction options, sample approvals, inspection requirements and the proposed production
-            schedule before placing an order. Minimum quantities, costs and timing depend on the agreed specification and factory.
+            Ask which fabric or trim sets the minimum order quantity for each color. A shared shell fabric may
+            still require separate orders for custom linings or zippers. Use the{" "}
+            <Link className="font-medium underline" href="/low-moq-clothing-manufacturer">small-batch quote checklist</Link>{" "}
+            to compare minimums, sampling fees and repeat orders.
+          </p>
+          <p className="mt-4 text-muted-foreground">
+            Review fit on the development sample. Before bulk production, approve a pre-production sample with
+            the agreed fabric, trims and labels, then decide which measurements and defects to check at{" "}
+            <Link className="font-medium underline" href="/quality#final-inspection">final inspection</Link>.
           </p>
 
           <h2 className="mb-4 mt-10">U.S. Labels and Testing to Confirm Before Sampling</h2>
@@ -111,9 +135,9 @@ export default function WovenApparelManufacturerUsaPage() {
           </div>
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-            <CTAButton href="/inquiry" size="lg">
-              Request Woven Production Evaluation
-            </CTAButton>
+            <Link href="/inquiry" className={buttonVariants({ size: "lg" })}>
+              Request a woven quote
+            </Link>
             <Link
               href="/capabilities#woven"
               className="inline-flex items-center justify-center rounded-md border border-border px-6 py-3 text-sm font-medium hover:bg-accent"
