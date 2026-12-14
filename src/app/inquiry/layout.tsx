@@ -9,9 +9,9 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Contact SourceLoom",
+  title: "Request an Apparel Manufacturing Quote",
   description:
-    "Contact SourceLoom about apparel production requirements by email or phone.",
+    "Ask SourceLoom in Dhaka about sourcing and producing apparel in Bangladesh. Send a garment brief, quantities and delivery target by email or call the team.",
   path: "/inquiry",
   keywords: [
     "apparel production inquiry",

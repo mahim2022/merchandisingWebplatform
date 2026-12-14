@@ -1,5 +1,20 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import { getContactPhone } from "@/lib/seo";
+import { Button } from "@/components/ui/button";
+
+const brief = [
+  "Hello SourceLoom,",
+  "",
+  "Please review the following apparel order for a quote.",
+  "",
+  "Garment and fabric:",
+  "Quantity by style, colour and size:",
+  "Delivery country and target date:",
+  "Sample, testing or packaging requirements:",
+  "",
+  "Company and contact name:",
+].join("\r\n");
+const quoteEmail = `mailto:contact@sourceloom.me?subject=Apparel%20quote%20request&body=${encodeURIComponent(brief)}`;
 
 export default function InquiryPage() {
   const phone = getContactPhone();
@@ -7,10 +22,18 @@ export default function InquiryPage() {
   return (
     <main>
       <section className="section-container gradient-hero">
-        <div className="mx-auto max-w-3xl text-center">
-          <h1 className="mb-6">Contact SourceLoom</h1>
-          <p className="text-lg text-muted-foreground">
-            Get in touch with our team to discuss your apparel production requirements.
+        <div className="relative z-10 mx-auto max-w-3xl text-center">
+          <h1 className="mb-5 text-4xl sm:text-5xl">Request an apparel quote</h1>
+          <p className="mx-auto max-w-2xl text-lg leading-8 text-muted-foreground">
+            Tell SourceLoom what you want to make, how many pieces you need per style
+            and where and when you need them delivered. A sketch or tech pack helps
+            us review the fabric, fit and finishing details.
+          </p>
+          <Button asChild size="lg" className="mt-6">
+            <a href={quoteEmail}><Mail aria-hidden="true" /> Start a quote email</a>
+          </Button>
+          <p className="mt-3 text-sm text-muted-foreground">
+            Opens an editable brief in your email app. Estimates are fine for an initial enquiry.
           </p>
         </div>
       </section>

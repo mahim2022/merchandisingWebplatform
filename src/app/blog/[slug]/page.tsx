@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import CTAButton from "@/components/ui/CTAButton";
+import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
@@ -14,7 +14,7 @@ import {
   getSiteUrl,
 } from "@/lib/seo";
 import { getBlogPostBySlug, getBlogPosts, buildFAQSchema } from "@/lib/blog";
-import { ArrowLeft, CalendarDays, Clock3, Tag } from "lucide-react";
+import { ArrowLeft, ArrowRight, CalendarDays, Clock3 } from "lucide-react";
 
 type BlogPostPageProps = {
   params: Promise<{
@@ -52,6 +52,8 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     openGraph: {
       ...baseMetadata.openGraph,
       type: "article",
+      publishedTime: post.publishedAt,
+      modifiedTime: post.updatedAt,
       images: [
         {
           url: post.heroImage,
@@ -108,12 +110,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   const relatedPosts = getBlogPosts().filter((entry) => post.relatedSlugs.includes(entry.slug));
   const faqSchema = buildFAQSchema(post);
+  const dateFormat = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "UTC" });
   const manufacturingPages = [
-    { label: "Compliance", href: "/compliance", description: "Audit history, certifications, and export documentation." },
-    { label: "Capacity", href: "/capacity", description: "Production output, sampling speed, and lead times." },
-    { label: "Factory", href: "/factory", description: "Facility background, workforce, and infrastructure." },
-    { label: "Quality", href: "/quality", description: "QC checkpoints, AQL standards, and defect handling." },
-    { label: "Low MOQ", href: "/low-moq-clothing-manufacturer", description: "Small-batch production and scalable launch planning." },
+    { label: "Compliance", href: "/compliance" },
+    { label: "Capacity", href: "/capacity" },
+    { label: "Factory", href: "/factory" },
+    { label: "Quality inspections", href: "/quality" },
+    { label: "Small-batch production", href: "/low-moq-clothing-manufacturer" },
   ];
 
   return (
@@ -146,32 +149,33 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <Badge>{post.category}</Badge>
             <span className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground">
               <CalendarDays className="h-4 w-4" />
-              {new Date(post.publishedAt).toLocaleDateString("en-US", {
-                month: "long",
-                day: "numeric",
-                year: "numeric",
-              })}
+              <time dateTime={post.publishedAt}>{dateFormat.format(new Date(post.publishedAt))}</time>
             </span>
+            {post.updatedAt !== post.publishedAt && (
+              <span className="text-sm text-muted-foreground">
+                Updated <time dateTime={post.updatedAt}>{dateFormat.format(new Date(post.updatedAt))}</time>
+              </span>
+            )}
             <span className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground">
               <Clock3 className="h-4 w-4" />
               {post.readTime}
             </span>
           </div>
 
-          <h1 className="mt-5 max-w-4xl text-5xl font-extrabold tracking-tight text-foreground lg:text-6xl">
+          <h1 className="mt-5 max-w-4xl text-3xl font-extrabold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
             {post.title}
           </h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-muted-foreground lg:text-xl">
             {post.excerpt}
           </p>
 
-          <div className="mt-7 flex flex-col gap-4 sm:flex-row">
-            <CTAButton href={post.supportPage.href}>
-              {post.supportPage.label}
-            </CTAButton>
-            <CTAButton href="/inquiry" variant="outline">
-              Request Production Evaluation
-            </CTAButton>
+          <div className="mt-6 flex flex-wrap items-center gap-5">
+            <Link href={post.supportPage.href} className="inline-flex items-center gap-2 font-semibold text-primary underline-offset-4 hover:underline">
+              {post.supportPage.label} <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
+            </Link>
+            {post.sources?.length ? (
+              <a href="#sources" className="text-sm font-medium underline underline-offset-4">View sources</a>
+            ) : null}
           </div>
         </div>
       </section>
@@ -198,37 +202,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 {post.intro}
               </p>
             </div>
-
-            <section className="rounded-2xl border border-border bg-muted/30 p-6 lg:p-8">
-              <h2 className="mb-4 text-2xl font-bold tracking-tight text-foreground">
-                Related manufacturing pages
-              </h2>
-              <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-                {manufacturingPages.map((page) => (
-                  <Link
-                    key={page.href}
-                    href={page.href}
-                    className="rounded-xl border border-border bg-background p-4 transition-colors hover:bg-accent"
-                  >
-                    <div className="text-base font-semibold text-foreground">{page.label}</div>
-                    <p className="mt-2 text-sm leading-6 text-muted-foreground">{page.description}</p>
-                  </Link>
-                ))}
-              </div>
-            </section>
-
-              <div className="rounded-2xl border border-border bg-muted/30 p-5 text-sm leading-7 text-muted-foreground">
-                Start with the relevant service page for the operational details, then use the
-                <Link href="/blog" className="font-semibold text-primary hover:underline">
-                  blog hub
-                </Link>
-                {" "}to compare the supporting guides. For this article, the best next step is
-                <Link href={post.supportPage.href} className="font-semibold text-primary hover:underline">
-                  {" "}
-                  {post.supportPage.label}
-                </Link>
-                .
-              </div>
 
             {post.sections.map((section) => (
               <section key={section.heading} className="space-y-5 border-b border-border pb-10 last:border-b-0 last:pb-0">
@@ -269,7 +242,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </section>
 
             {post.sources && (
-              <section className="space-y-3">
+              <section id="sources" className="scroll-mt-28 space-y-3">
                 <h2 className="text-3xl font-bold tracking-tight">Sources</h2>
                 <ul className="space-y-2">{post.sources.map((source) => (
                   <li key={source.url}><a className="text-primary underline" href={source.url}>{source.label}</a></li>
@@ -298,27 +271,35 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 </div>
               </section>
             )}
+            <nav aria-label="Manufacturing services" className="flex flex-wrap gap-x-5 gap-y-3 border-t border-border pt-6 text-sm">
+              {manufacturingPages.map((page) => (
+                <Link key={page.href} href={page.href} className="font-medium text-primary underline underline-offset-4">
+                  {page.label}
+                </Link>
+              ))}
+            </nav>
           </article>
 
           <aside className="space-y-6 self-start lg:sticky lg:top-24">
-            <Card>
+            <Card className="bg-primary text-primary-foreground">
               <CardHeader>
-                <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-                  <Tag className="h-4 w-4" />
-                  Supporting page
-                </div>
-                <CardTitle className="text-2xl font-bold tracking-tight text-foreground">
-                  {post.supportPage.label}
+                <CardTitle className="text-2xl font-bold tracking-tight text-primary-foreground">
+                  Planning an apparel order?
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
-                <p className="text-sm leading-7 text-muted-foreground">
-                  Use this article to prepare, then move into the relevant service page
-                  for capability, capacity, or compliance details.
+                <p className="text-sm leading-7 text-primary-foreground/90">
+                  Share your garment type, fabric, quantity by style, delivery market and target date.
+                  Include a tech pack if you have one.
                 </p>
-                <CTAButton href={post.supportPage.href} size="sm" className="w-full">
-                  Open supporting page
-                </CTAButton>
+                <Button asChild variant="secondary" className="w-full">
+                  <Link href="/inquiry">Send a sourcing brief <ArrowRight aria-hidden="true" /></Link>
+                </Button>
+                {contactEmail && (
+                  <a href={`mailto:${contactEmail}`} className="block break-all text-sm underline underline-offset-4">
+                    {contactEmail}
+                  </a>
+                )}
               </CardContent>
             </Card>
 
@@ -343,24 +324,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     </p>
                   </Link>
                 ))}
-              </CardContent>
-            </Card>
-
-            <Card className="bg-primary text-primary-foreground">
-              <CardHeader>
-                <CardTitle className="text-2xl font-bold tracking-tight text-primary-foreground">
-                  Need a fast sourcing answer?
-                </CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-4">
-                <p className="text-sm leading-7 text-primary-foreground/90">
-                  Send your tech pack, order quantity, and target delivery window.
-                  We will confirm feasibility within 24 hours.
-                </p>
-                <CTAButton href="/inquiry" variant="secondary" size="sm" className="w-full">
-                  Request Evaluation
-                </CTAButton>
-                <p className="text-xs text-primary-foreground/80">{contactEmail}</p>
               </CardContent>
             </Card>
           </aside>

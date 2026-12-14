@@ -24,6 +24,7 @@ const pages: { path: string; lastModified?: string }[] = [
   },
   {
     path: "/inquiry",
+    lastModified: "2026-12-15",
   },
   {
     path: "/knit-garment-manufacturer",

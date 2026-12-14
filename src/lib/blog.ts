@@ -541,64 +541,58 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "low-moq-factory-sourcing",
-    title: "How to Find and Vet a Low-MOQ Apparel Manufacturer",
+    title: "Low MOQ Clothing Manufacturing: How to Compare Factory Quotes",
     excerpt:
-      "A practical roadmap for navigating the low-MOQ factory landscape without sacrificing quality or reliability.",
+      "Does the minimum apply per style, per color or across the order? Use a 300-shirt example to compare small-batch quotes, fabric minimums and setup costs.",
     category: "Sourcing",
-    readTime: "7 min read",
+    readTime: "3 min read",
     publishedAt: "2026-05-05",
-    updatedAt: "2026-05-05",
+    updatedAt: "2026-12-15",
     heroImage: "/images/home/capability-knit.jpg",
-    heroAlt: "Low-MOQ apparel manufacturing facility",
+    heroAlt: "Knit apparel production",
     supportPage: {
-      label: "Explore low-MOQ manufacturing",
+      label: "Prepare a small-batch quote request",
       href: "/low-moq-clothing-manufacturer",
     },
     keywords: [
       "low MOQ apparel manufacturer",
-      "find clothing manufacturer low minimum",
-      "low minimum order quantity clothing",
+      "small batch clothing quotes",
+      "minimum order quantity by color",
     ],
     intro:
-      "Finding a low-MOQ factory is not about accepting lower standards. It is about identifying a manufacturer with experience scaling smaller orders, systems to track them, and the willingness to invest in your brand even when the first order is modest.",
+      "MOQ means minimum order quantity. A factory might quote a minimum for each style while the fabric mill requires a separate minimum for each dyed color. Before comparing unit prices, send both suppliers the same breakdown of styles, colors and sizes and ask which quantities they can quote.",
     takeaways: [
-      "Low MOQ does not mean low quality—it means structured efficiency.",
-      "Vet the factory's ability to handle smaller orders, not just the willingness.",
-      "Communication clarity early on determines success across all order sizes.",
+      "Ask what counts toward each minimum and which sizes can share it.",
+      "Compare the total cost for the quantities you plan to sell, including unused materials and one-time charges.",
+      "Get the approved sample, inspection criteria and reorder terms in writing.",
     ],
     sections: [
       {
-        heading: "Understand why a factory accepts low MOQs",
+        heading: "Can you split 300 shirts across three colors?",
         paragraphs: [
-          "Not all factories can profitably handle MOQs below 500 or 1,000 units per style. Those that do have usually invested in flexible production systems, modular workflows, and strong supply chain partnerships.",
-          "When vetting a low-MOQ factory, ask about their production philosophy. Do they batch similar products together to reduce setup time? Do they have flexible fabric suppliers? Have they built repeatable processes for small-order sampling?",
-        ],
-        bullets: [
-          "Low-MOQ factories usually invest in lean workflows and modular setups.",
-          "They often batch similar styles to reduce machine changeover and waste.",
-          "Supply relationships are tighter and more carefully managed.",
-          "Quality control systems are usually more rigorous to offset lower scale.",
-        ],
-      },
-      {
-        heading: "Evaluate their production infrastructure",
-        paragraphs: [
-          "Ask for evidence of how they handle small order logistical logistics. Request samples from previous small orders, timelines they've met for low-MOQ buyers, and how they manage fabric and component purchasing when orders do not justify bulk minimums.",
+          "Suppose you want one shirt in navy, white and olive, with 100 pieces of each. Factory A quotes 300 pieces per style and allows 100 per color. Your proposed split meets both conditions. Factory B quotes 150 per color. To use all three colors with that supplier, you would need 450 pieces.",
+          "If you want to stay at 300 pieces, ask Factory B to quote two colors at 150 each. Check whether the same restrictions apply to the fabric, labels, buttons and packaging before choosing.",
         ],
         callout:
-          "A low-MOQ factory should have references from other emerging brands or small order buyers. Those references tell you whether the infrastructure is real or just theoretical.",
+          "These quantities illustrate how to read a quote. Ask the proposed factory to confirm its minimums for your design.",
       },
       {
-        heading: "Build the relationship from sampling onward",
+        heading: "Compare what you would actually pay",
         paragraphs: [
-          "The first order is often where misalignment happens. Be clear about what you need: exact timeline, quality tolerance, communication cadence, and how you want to handle changes or rework.",
-          "A strong low-MOQ factory will confirm these details upfront and deliver against them. That builds trust for future orders, higher volumes, and easier collaboration.",
+          "Ask each supplier to quote the same fabric weight, construction, print, labels, packaging and delivery terms. List one-time charges separately so you can compare the first order with a repeat order.",
+          "For example, a $90 print setup charge adds $0.30 per shirt to a 300-piece run. If the supplier includes setup in the unit price, leave it out of your separate cost calculation.",
         ],
         bullets: [
-          "Confirm the sample timeline and approval process in writing.",
-          "Define quality standards and inspection checkpoints during sampling.",
-          "Establish a clear escalation path for production issues.",
-          "Discuss how orders scale if the style sells well.",
+          "Will the mill charge for unused fabric, and can you reserve it for a reorder?",
+          "Would a stock color or shared fabric reduce the minimum? Can you approve a swatch first?",
+          "Are sampling, testing, inspection and freight included? Which charges repeat for each color?",
+        ],
+      },
+      {
+        heading: "Check the sample and reorder terms",
+        paragraphs: [
+          "Request a sample in the proposed fabric and compare its measurements, shrinkage after washing, shade and finishing with your brief. Mark any corrections and agree which version the factory will use as the production reference.",
+          "Ask when the delivery clock starts. A supplier quoting from sample approval may have a different shipping date from one quoting from fabric arrival. Confirm the date for your first run, then ask whether a reorder of just the best-selling color would qualify at the same quantity and price.",
         ],
       },
     ],

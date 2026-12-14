@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { buildBreadcrumbSchema, buildPageMetadata, getSiteUrl } from "@/lib/seo";
 import { getBlogPosts } from "@/lib/blog";
-import { ArrowRight, CalendarDays, Clock3, Download } from "lucide-react";
+import { ArrowRight, CalendarDays, Clock3 } from "lucide-react";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Apparel Sourcing Blog & Manufacturing Guides",
@@ -55,12 +55,11 @@ export default function BlogPage() {
     url: new URL("/blog", siteUrl).toString(),
     mainEntity: {
       "@type": "ItemList",
-      itemListElement: blogPosts.slice(0, 10).map((post, index) => ({
-        "@type": "BlogPosting",
+      itemListElement: [...news, ...guides].map((post, index) => ({
+        "@type": "ListItem",
         position: index + 1,
-        headline: post.title,
+        name: post.title,
         url: new URL(`/blog/${post.slug}`, siteUrl).toString(),
-        datePublished: post.publishedAt,
       })),
     },
   };
@@ -82,11 +81,11 @@ export default function BlogPage() {
             <Badge variant="secondary" className="mb-4">
               Sourcing Guides & News
             </Badge>
-            <h1 className="mb-4 text-5xl font-extrabold tracking-tight text-foreground lg:text-6xl">
-              Navigate apparel manufacturing with confidence
+            <h1 className="mb-4 text-4xl font-extrabold tracking-tight text-foreground lg:text-6xl">
+              Apparel sourcing guides for buyers
             </h1>
             <p className="max-w-2xl text-lg leading-8 text-muted-foreground lg:text-xl">
-              Buyer guides and sourced updates on apparel manufacturing, supplier evaluation and trade developments for brands sourcing internationally.
+              Compare factory quotes, check supplier documents and plan your first production run in Bangladesh.
             </p>
           </div>
         </div>
@@ -153,7 +152,7 @@ export default function BlogPage() {
                   Read the full article
                 </CTAButton>
                 <CTAButton href={featuredPost.supportPage.href} variant="outline" size="sm">
-                  Open supporting page
+                  {featuredPost.supportPage.label}
                 </CTAButton>
               </div>
             </CardContent>
@@ -204,7 +203,7 @@ export default function BlogPage() {
                         href={post.supportPage.href}
                         className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
                       >
-                        Supporting page: {post.supportPage.label}
+                        {post.supportPage.label}
                       </Link>
                     </div>
                   </CardContent>
@@ -237,7 +236,7 @@ export default function BlogPage() {
           <Card>
             <CardHeader>
               <CardTitle className="text-xl font-bold tracking-tight text-foreground">
-                Manufacturing pillars
+                Manufacturing services
               </CardTitle>
             </CardHeader>
             <CardContent className="grid gap-3 sm:grid-cols-2">
@@ -256,16 +255,15 @@ export default function BlogPage() {
           <Card className="border-2 border-primary bg-primary/5">
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-bold tracking-tight text-foreground">
-                <Download className="h-5 w-5 text-primary" />
-                Get the vetting checklist
+                Checking a supplier for an EU order?
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-3 text-sm">
               <p className="leading-6 text-muted-foreground">
-                Download a free checklist to evaluate manufacturers before production. Covers compliance, capacity, communications, and MOQ vetting.
+                Review fibre labels, factory documents and the evidence to request before approving production.
               </p>
-              <CTAButton href="#" size="sm" className="w-full pointer-events-none opacity-70">
-                Coming soon: Free PDF
+              <CTAButton href="/blog/european-apparel-sourcing-compliance-guide" size="sm" className="w-full">
+                EU compliance checklist
               </CTAButton>
             </CardContent>
           </Card>
@@ -294,10 +292,10 @@ export default function BlogPage() {
                 Ready to source?
               </p>
               <p className="text-sm leading-7 text-accent-foreground/90">
-                Send your product details, order quantity, and delivery window. We will confirm feasibility within 24 hours.
+                Share your product details, order quantity and delivery window for review.
               </p>
               <CTAButton href="/inquiry" size="sm" className="w-full">
-                Request Production Evaluation
+                Request an apparel quote
               </CTAButton>
             </CardContent>
           </Card>
