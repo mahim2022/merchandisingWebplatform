@@ -38,6 +38,7 @@ const pages: { path: string; lastModified?: string }[] = [
     lastModified: "2026-12-15",
   },
   {
+    lastModified: "2026-12-16",
     path: "/usa-canada-apparel-sourcing",
   },
   {

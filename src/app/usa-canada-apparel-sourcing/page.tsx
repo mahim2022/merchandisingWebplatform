@@ -76,6 +76,7 @@ export default function UsaCanadaApparelSourcingPage() {
             adviser can confirm the rules and duties that apply to your shipment.
           </p>
 
+          <p className="mt-6">Comparing quotes from Bangladesh and Indonesia? Read the <Link className="underline" href="/blog/canada-indonesia-apparel-tariffs-2026">December 2026 Canadian apparel tariff update</Link> before estimating duty.</p>
           <h2 className="mb-4 mt-10">Questions from US and Canadian buyers</h2>
           <div className="space-y-5">
             {questions.map((item) => (

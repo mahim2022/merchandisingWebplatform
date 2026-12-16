@@ -36,6 +36,48 @@ export type BlogPost = {
 
 const blogPosts: BlogPost[] = [
   {
+    slug: "canada-indonesia-apparel-tariffs-2026",
+    title: "Canada’s new Indonesia tariff for apparel buyers",
+    excerpt: "Comparing knit or woven orders for Canada? Check the tariff line and origin evidence before adding a duty saving to your costing sheet.",
+    category: "News",
+    readTime: "2 min read",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    heroImage: "/images/home/capability-woven.jpg",
+    heroAlt: "Woven apparel",
+    supportPage: { label: "Plan a Canadian apparel order", href: "/usa-canada-apparel-sourcing" },
+    keywords: ["Canada Indonesia apparel tariffs", "IDT", "Canadian apparel sourcing"],
+    intro: "The Canada–Indonesia Comprehensive Economic Partnership Agreement took effect on 1 December 2026. If a supplier has quoted duty-free delivery to Canada on that basis, ask which tariff item supports the quote. Canada’s December apparel tables still show positive Indonesia Tariff (IDT) rates on some lines.",
+    takeaways: [
+      "Check each garment against the Canadian tariff schedule in force on the import date.",
+      "Verify origin separately from the shipping address.",
+      "Keep a duty estimate in your cost comparison until your broker confirms the claim.",
+    ],
+    sections: [
+      {
+        heading: "Why the tariff line matters",
+        paragraphs: [
+          "The customs notice describes broad duty relief. The December tables for both Chapter 61 and Chapter 62 include entries showing 16.5% under IDT. That figure applies to specific items only. Ask your broker to reconcile the exact entry with the notice before you approve the costing.",
+          "For example, a buyer comparing two outerwear quotes should ask for the fabric construction and fibre composition of each style. Start with Chapter 61 for knitted or crocheted garments and Chapter 62 for other apparel, including woven garments. Check the chapter notes and full item description before choosing a rate.",
+        ],
+      },
+      {
+        heading: "What to request before placing the order",
+        paragraphs: [
+          "Ask the supplier for the production location and supporting origin records. Check the applicable Chapter 3 origin rule and obtain the declaration of origin for a preferential claim. A shipment leaving Indonesia alone does not establish eligibility.",
+          "When comparing Indonesian and Bangladeshi offers, give both suppliers the same product specification, order quantity and delivery terms. Record freight and estimated duty separately for each origin. The Indonesia tariff cannot be applied to a Bangladeshi-origin garment.",
+        ],
+        bullets: ["Record the style, tariff item and import date.", "Ask the broker to confirm the treatment, rate and supporting document for each style.", "Save the dated tariff reference with the quote so the calculation can be checked before shipment."],
+      },
+    ],
+    relatedSlugs: ["usa-canada-apparel-sourcing-guide", "knit-vs-woven-vs-denim"],
+    sources: [
+      { label: "CBSA Customs Notice 26-31", url: "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-31-eng.html" },
+      { label: "Canadian tariff, Chapter 61 - knitted or crocheted apparel", url: "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch61-eng.html" },
+      { label: "Canadian tariff, Chapter 62 - other apparel", url: "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch62-eng.html" },
+    ],
+  },
+  {
     slug: "eu-ecommerce-import-product-identifiers-apparel-2026",
     title: "EU E-commerce Imports: Product Identifiers for Apparel Sellers",
     excerpt: "A November 2026 customs reporting change affects qualifying low-value goods sold to EU customers at a distance. Here is what apparel sellers should check.",
