@@ -655,7 +655,7 @@ const blogPosts: BlogPost[] = [
     category: "Sourcing",
     readTime: "6 min read",
     publishedAt: "2026-05-04",
-    updatedAt: "2026-05-04",
+    updatedAt: "2026-12-22",
     heroImage: "/images/home/factory2.jpeg",
     heroAlt: "North American apparel manufacturing facility",
     supportPage: {
@@ -710,8 +710,23 @@ const blogPosts: BlogPost[] = [
           "Plan for a slightly longer sampling phase to refine details upfront.",
         ],
       },
+      {
+        heading: "US customs: confirm who will import your order from January 2027",
+        paragraphs: [
+          "If an apparel order will enter the United States with a foreign importer of record, check the customs arrangements before agreeing to duty-paid delivery. US Customs and Border Protection (CBP) announced transitional guidance on 11 December 2026 for its interim final rule effective 5 January 2027.",
+          "From 5 January, importers of record must declare whether they qualify as a US or foreign importer. CBP says its Automated Commercial Environment will issue warnings during phased enforcement through 5 May 2027. Foreign importers may temporarily use a licensed broker that is either CTPAT-certified or CTPAT-validated; CBP will announce the cutoff for broker applications to qualify for this flexibility.",
+        ],
+        bullets: [
+          "Confirm the legal entity that will act as importer of record for each US shipment, including duty-paid orders.",
+          "Ask your US customs broker to confirm the importer classification, broker eligibility and entry data needed before 5 January 2027.",
+          "Check CBP's latest guidance before shipment, particularly the announced transition and broker application cutoff.",
+        ],
+      },
     ],
     relatedSlugs: ["moq-for-apparel-production", "apparel-compliance-checklist"],
+    sources: [
+      { label: "US Customs and Border Protection, 11 December 2026 implementation guidance for foreign importers of record", url: "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e" },
+    ],
   },
   {
     slug: "apparel-sampling-approval-process",
