@@ -934,11 +934,11 @@ const blogPosts: BlogPost[] = [
   {
     slug: "european-apparel-sourcing-compliance-guide",
     title: "EU Apparel Manufacturing Compliance: A Buyer Checklist",
-    excerpt: "A practical starting point for EU apparel buyers: fibre labels, supplier evidence, due diligence and developing digital product passport rules.",
+    excerpt: "A practical starting point for EU apparel buyers: fibre labels, German label approval, supplier evidence, due diligence and developing digital product passport rules.",
     category: "Compliance",
     readTime: "5 min read",
     publishedAt: "2026-05-06",
-    updatedAt: "2026-11-26",
+    updatedAt: "2026-12-23",
     heroImage: "/images/home/compliance-audit.png",
     heroAlt: "Illustration of apparel compliance documentation",
     supportPage: { label: "Discuss your sourcing requirements", href: "/inquiry" },
@@ -952,6 +952,19 @@ const blogPosts: BlogPost[] = [
     ],
     sections: [
       { heading: "Start with the product and its destination", paragraphs: ["For textile products sold in the EU, fibre composition labelling rules apply, with specific provisions and exceptions. Check the product category, permitted fibre names, relevant language requirements and any non-textile parts of animal origin against official guidance. Other rules may apply depending on the product and the market.", "Specify the garment, fabric composition, intended countries, age group and end use in your sourcing brief. Agree who will check the label and the final product before it is placed on the market."] },
+      {
+        heading: "What should I approve before ordering labels for Germany?",
+        paragraphs: [
+          "For garments within the scope of the textile labelling rules, Germany requires fibre composition information in German, including for online retail offers. Additional languages are permitted. Section 4 of the German Textile Labelling Act allows qualifying supply-chain transactions to use accompanying commercial documents, subject to the EU rules. Check applicable exceptions with the importer before consumer sale.",
+          "Before approving bulk labels for a Germany-bound order, agree the required artwork and product listing text with the importer or responsible manufacturer."
+        ],
+        bullets: [
+          "Request the actual fabric and component composition and the records supporting it.",
+          "Check authorised fibre names, percentages in descending order where applicable, legibility and any required non-textile animal-origin indication on the garment label.",
+          "Approve German or multilingual label artwork and the German fibre composition text for the online listing before ordering labels.",
+          "Agree who signs off on the artwork, check a pre-production label against the approved version and confirm the final lot matches. Record any changes and corrections."
+        ]
+      },
       { heading: "Request evidence for the actual production facility", paragraphs: ["Ask who will make and process the order, which facilities are involved and which documents can be supplied. Compare facility names, scope and validity dates with the proposed work. A buyer may request social audit reports, corrective action plans or certificates, but requirements depend on the buyer, product and applicable rules.", "An audit describes an assessment at a point in time; it does not by itself guarantee ongoing compliance. Ask how findings are corrected and verified, and verify any certificate with its issuer where possible."], bullets: ["Identify sewing, washing, printing and other relevant facilities.", "Request recent applicable reports and follow-up on unresolved findings.", "Confirm material claims and the chain of supporting documents for the specific order."] },
       { heading: "Understand due diligence and future passport rules", paragraphs: ["The EU corporate sustainability due diligence directive applies to companies within its defined scope; it is not a blanket requirement for every apparel buyer to hold a particular factory audit. The Commission says the directive was amended in 2026, with national measures to be applied from 26 July 2029, subject to the stated reporting exception. Check current law and your company's circumstances.", "Textile apparel is a priority under the EU ecodesign framework. The Commission says textile-specific digital product passport requirements will be defined in a future delegated act. Mapping product and supplier records now can help preparation, but the final textile data requirements and compliance dates should not be assumed."] },
       { heading: "Prepare a useful request for a supplier", paragraphs: ["Share a technical pack or product description, fabrics, estimated quantities, destination markets, target delivery window and any retailer-specific documentation. Ask the proposed supplier to identify gaps and confirm which facilities and evidence are relevant before agreeing production.", "SourceLoom can discuss product development and factory arrangements for a particular brief. Facility documents, order size, price and timing should be confirmed for that project."] }
@@ -963,6 +976,8 @@ const blogPosts: BlogPost[] = [
     ],
     sources: [
       { label: "Your Europe: Textile labelling requirements", url: "https://europa.eu/youreurope/business/product-rules-compliance/textiles-and-footwear/textile-label/index_en.htm" },
+      { label: "Germany: Textile Labelling Act, Section 4", url: "https://www.gesetze-im-internet.de/textilkennzg_2016/__4.html" },
+      { label: "European Commission: Textile labelling rules", url: "https://transition-pathways.europa.eu/textiles/library-and-support-resources/textile-labelling-rules" },
       { label: "European Commission: Corporate sustainability due diligence", url: "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en" },
       { label: "European Commission: Textile apparel and the digital product passport", url: "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en" }
     ],
