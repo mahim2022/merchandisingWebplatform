@@ -9,6 +9,7 @@ const brief = [
   "",
   "Garment and fabric:",
   "Quantity by style, colour and size:",
+  "Alternative quantity to price and preferred shipping terms:",
   "Delivery country and target date:",
   "Sample, testing or packaging requirements:",
   "",
@@ -30,12 +31,17 @@ export default function InquiryPage() {
             us review the fabric, fit and finishing details.
           </p>
           <Button asChild size="lg" className="mt-6">
-            <a href={quoteEmail}><Mail aria-hidden="true" /> Start a quote email</a>
+            <a href={quoteEmail} data-quote-brief><Mail aria-hidden="true" /> Start a quote email</a>
           </Button>
           <p className="mt-3 text-sm text-muted-foreground">
             Opens an editable brief in your email app. Estimates are fine for an initial enquiry.
           </p>
         </div>
+      </section>
+      <section className="section-container mx-auto max-w-3xl">
+        <h2 className="mb-3 text-2xl">Compare quotes for the same order</h2>
+        <p className="leading-7 text-muted-foreground">For a 300-piece order in three colours, ask whether the minimum applies to the whole style or to each 100-piece colour run. Request a second price at the next quantity break and keep fabric, packaging and delivery terms the same.</p>
+        <a href="/apparel-quote-brief.txt" download className="mt-4 inline-flex min-h-11 items-center font-medium text-primary underline">Download the apparel quote template (TXT)</a>
       </section>
       <section className="section-container pattern-grid">
         <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-3">

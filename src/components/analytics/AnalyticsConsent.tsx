@@ -18,11 +18,16 @@ const sendGoogleEvent: (command: "event", name: string, parameters: Record<strin
 function trackContactClick(event: MouseEvent) {
   const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
   if (!(link instanceof HTMLAnchorElement)) return;
-  const name = link.protocol === "mailto:" ? "email_click" : link.protocol === "tel:" ? "phone_click" : null;
+  const name = link.protocol === "mailto:" ? "email_click"
+    : link.protocol === "tel:" ? "phone_click"
+    : link.origin === location.origin && link.pathname === "/apparel-quote-brief.txt" ? "quote_brief_download_click"
+    : link.protocol === "https:" && ["wa.me", "api.whatsapp.com"].includes(link.hostname) ? "whatsapp_click"
+    : null;
   if (!name) return;
   const pagePath = window.location.pathname;
   sendGoogleEvent("event", name, {
     send_to: GA_MEASUREMENT_ID,
+    contact_context: link.hasAttribute("data-quote-brief") ? "quote_brief" : "general",
     page_location: window.location.origin + pagePath,
     page_path: pagePath,
   });

@@ -15,6 +15,7 @@ const pages: { path: string; lastModified?: string }[] = [
   },
   {
     path: "/compliance",
+    lastModified: "2026-12-26",
   },
   {
     path: "/denim-jeans-private-label",
@@ -24,7 +25,7 @@ const pages: { path: string; lastModified?: string }[] = [
   },
   {
     path: "/inquiry",
-    lastModified: "2026-12-15",
+    lastModified: "2026-12-26",
   },
   {
     path: "/knit-garment-manufacturer",

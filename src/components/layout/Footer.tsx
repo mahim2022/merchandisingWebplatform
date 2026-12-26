@@ -25,7 +25,6 @@ export default function Footer() {
             <div className="flex flex-wrap gap-2">
               <Badge variant="secondary">WRAP Certified</Badge>
               <Badge variant="secondary">BSCI Compliant</Badge>
-              <Badge variant="secondary">Oeko-Tex</Badge>
               <Badge variant="secondary">ISO 9001</Badge>
             </div>
           </div>

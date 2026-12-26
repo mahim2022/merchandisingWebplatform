@@ -27,9 +27,9 @@ const breadcrumbSchema = buildBreadcrumbSchema({
 const faqSchema = buildFaqSchema({
   questions: [
     {
-      question: "Which certifications do you currently hold?",
+      question: "How can buyers check certificate coverage?",
       answer:
-        "We list WRAP Gold, BSCI, Oeko-Tex Standard 100, ISO 9001, and SEDEX status on the compliance page, with GOTS in progress.",
+        "Ask for the holder, facility, article scope and expiry date. The listed March 2026 OEKO-TEX record is historical.",
     },
     {
       question: "Can buyers review audit history?",
@@ -70,7 +70,7 @@ export default function CompliancePage() {
       "Certification",
       "March 2025",
       "March 2026",
-      "Product Class I",
+      "Expired record (Class I)",
     ],
     [
       "ISO 9001:2015 (Quality Management)",
@@ -175,12 +175,12 @@ export default function CompliancePage() {
 
       {/* Certifications Overview */}
       <section className="section-container">
-        <h2 className="mb-8 text-center">Current Certifications & Audits</h2>
+        <h2 className="mb-8 text-center">Certifications and audit history</h2>
         <Card>
           <CardHeader>
-            <CardTitle>Active Certifications</CardTitle>
+            <CardTitle>Certificate dates and scope</CardTitle>
             <p className="text-sm text-muted-foreground mt-2">
-              All certifications and audit reports available for buyer verification
+              Check the holder, facility, covered articles and expiry before relying on a certificate. The OEKO-TEX record below expired in March 2026. Ask for current documentation for your product.
             </p>
           </CardHeader>
           <CardContent>
@@ -206,10 +206,7 @@ export default function CompliancePage() {
             <ShieldCheck className="h-4 w-4 mr-2" />
             BSCI Good Rating
           </Badge>
-          <Badge variant="default" className="px-4 py-2">
-            <FileCheck className="h-4 w-4 mr-2" />
-            Oeko-Tex Class I
-          </Badge>
+
           <Badge variant="default" className="px-4 py-2">
             <ShieldCheck className="h-4 w-4 mr-2" />
             ISO 9001:2015
@@ -329,14 +326,14 @@ export default function CompliancePage() {
         </div>
       </section>
 
-      {/* Certificate Downloads */}
+      {/* Request supporting documents */}
       <section className="section-container gradient-subtle">
         <h2 className="mb-8 text-center">Certificate Downloads</h2>
         <Card>
           <CardHeader>
             <CardTitle>
               <Download className="h-5 w-5 inline mr-2" />
-              Downloadable Certificates
+              Documents available by request
             </CardTitle>
             <p className="text-sm text-muted-foreground mt-2">
               Full certification documents available upon buyer request
@@ -372,20 +369,7 @@ export default function CompliancePage() {
                 <Badge variant="secondary">Available on Request</Badge>
               </div>
 
-              <div className="flex items-center justify-between p-4 border border-border rounded-lg hover:bg-muted/30 transition-colors">
-                <div className="flex items-center gap-3">
-                  <FileCheck className="h-5 w-5 text-primary" />
-                  <div>
-                    <h4 className="font-semibold text-sm">
-                      Oeko-Tex Certificate
-                    </h4>
-                    <p className="text-xs text-muted-foreground">
-                      Class I - Product Safety
-                    </p>
-                  </div>
-                </div>
-                <Badge variant="secondary">Available on Request</Badge>
-              </div>
+
 
               <div className="flex items-center justify-between p-4 border border-border rounded-lg hover:bg-muted/30 transition-colors">
                 <div className="flex items-center gap-3">

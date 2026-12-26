@@ -397,7 +397,6 @@ export default function Home() {
         <div className="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto">
             <CertificationBadge name="WRAP Certified" />
             <CertificationBadge name="BSCI Compliant" />
-            <CertificationBadge name="Oeko-Tex Standard 100" />
             <CertificationBadge name="ISO 9001:2015" />
             <CertificationBadge name="SEDEX Member" />
             <CertificationBadge name="GOTS (In Progress)" />
