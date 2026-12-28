@@ -1,0 +1,69 @@
+{
+  "sourceloom": {
+    "site": "https://sourceloom.me",
+    "pages": {
+      "/blog": {
+        "links": [
+          "/blog/eu-digital-product-passport-registry-textile-buyers-2026",
+          "/blog/european-apparel-sourcing-compliance-guide"
+        ]
+      },
+      "/compliance": {
+        "links": [
+          "/blog/eu-digital-product-passport-registry-textile-buyers-2026"
+        ]
+      },
+      "/blog/eu-digital-product-passport-registry-textile-buyers-2026": {
+        "links": [
+          "/compliance"
+        ]
+      },
+      "/blog/moq-for-apparel-production": {
+        "links": [
+          "/low-moq-clothing-manufacturer"
+        ]
+      },
+      "/woven-apparel-manufacturer-usa": {
+        "links": [
+          "/inquiry",
+          "/quality"
+        ]
+      },
+      "/inquiry": {
+        "contact": [
+          "mailto:contact@sourceloom.me",
+          "tel:+8801625069703"
+        ]
+      },
+      "/low-moq-clothing-manufacturer": {
+        "links": [
+          "/inquiry"
+        ]
+      },
+      "/": {
+        "links": [
+          "/woven-apparel-manufacturer-usa",
+          "/quality"
+        ]
+      },
+      "/quality": {
+        "links": [
+          "/inquiry",
+          "/woven-apparel-manufacturer-usa"
+        ]
+      },
+      "/blog/low-moq-factory-sourcing": {
+        "links": [
+          "/low-moq-clothing-manufacturer",
+          "/inquiry"
+        ]
+      },
+      "/blog/european-apparel-sourcing-compliance-guide": {
+        "links": [
+          "/inquiry",
+          "/blog/eu-digital-product-passport-registry-textile-buyers-2026"
+        ]
+      }
+    }
+  }
+}
