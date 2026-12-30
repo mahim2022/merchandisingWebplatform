@@ -1063,7 +1063,7 @@ const blogPosts: BlogPost[] = [
         heading: "5. Compare small-order quotes on the same worksheet",
         paragraphs: [
           "Ask each supplier to return the same fields: sample charge, sample lead time, unit price at each quantity, fabric minimum, colour minimum, trim minimum, testing cost, inspection arrangement, packing, freight basis, payment terms and quote validity. Separate one-time development costs from recurring unit costs.",
-          "Do not describe a quantity as "low MOQ" without writing the actual minimum by style, colour and fabric. A supplier may accept a small total order but require a larger fabric or trim minimum. If the first run is limited, ask whether colours can share fabric, whether a stock fabric is acceptable and what compromises that creates."
+          "Do not describe a quantity as 'low MOQ' without writing the actual minimum by style, colour and fabric. A supplier may accept a small total order but require a larger fabric or trim minimum. If the first run is limited, ask whether colours can share fabric, whether a stock fabric is acceptable and what compromises that creates."
         ]
       },
       {
