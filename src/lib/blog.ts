@@ -1014,7 +1014,7 @@ const blogPosts: BlogPost[] = [
       {
         heading: "1. Lock the product definition",
         paragraphs: [
-          "Start with one style number, product name and intended market. Add front and back flats, a measurement chart with tolerances, size range, colourways, order quantity by size and packing method. State whether the garment is a shirt, trouser, jacket, overshirt or another construction; "woven" alone is not enough to price the work.",
+          "Start with one style number, product name and intended market. Add front and back flats, a measurement chart with tolerances, size range, colourways, order quantity by size and packing method. State whether the garment is a shirt, trouser, jacket, overshirt or another construction; 'woven' alone is not enough to price the work.",
           "Record the fabric composition, weight or target weight, weave or construction, finish, colour standard and whether the fabric is buyer-supplied or factory-sourced. If the fabric is not final, mark the field as provisional and ask for a revised quote after the swatch or lab result is approved."
         ],
         bullets: [
