@@ -995,7 +995,7 @@ const blogPosts: BlogPost[] = [
     heroImage: "/images/home/capability-woven.jpg",
     heroAlt: "Woven apparel production",
     imageCaption: "Existing SourceLoom site image; used as a general woven-apparel illustration, not as proof of a specific order or facility.",
-    supportPage: { label: "Discuss a woven apparel brief", href: "/inquiry" },
+    supportPage: { label: "Explore woven apparel sourcing for the U.S.", href: "/woven-apparel-manufacturer-usa" },
     keywords: [
       "woven apparel tech pack checklist",
       "woven garment manufacturer",
@@ -1036,7 +1036,8 @@ const blogPosts: BlogPost[] = [
         heading: "3. Put market checks beside the product data",
         paragraphs: [
           "For EU sales, textile products placed on the market must meet the applicable textile-labelling rules; confirm the fibre-composition and language requirements for the countries where the product will be sold. For U.S. sales, the FTC describes fibre content, country of origin and responsible-business identification rules, and its Care Labeling Rule requires care instructions for covered apparel.",
-          "Safety and documentation depend on the product and destination. For general-use apparel in U.S. commerce, CPSC points to the flammability standard in 16 CFR part 1610 and written General Certificates of Conformity based on testing or a reasonable testing program. Treat these as buyer-side checks to confirm with the responsible importer or compliance adviser, not as a claim that a factory certificate covers every style."
+          "For U.S. adult apparel, ask the importer to record the fabric and the basis for any testing exemption under 16 CFR 1610.1(d). The garment must still meet the flammability standard. CPSC says it will not enforce the General Certificate of Conformity requirement for adult apparel that qualifies for this exemption. For covered adult apparel without an exemption, the importer needs a certificate based on testing or a reasonable testing program. Check children's garments separately.",
+          "For imports that require a CPSC certificate, confirm the entry route with the broker. Electronic filing of certificate data began on 8 July 2026 for most imports. For goods withdrawn from a U.S. Foreign Trade Zone for consumption or warehousing, the requirement starts on 8 January 2027. Before booking shipment, agree who will supply the certificate data to the importer for filing at entry."
         ],
         bullets: [
           "Destination countries and sales channel",
@@ -1074,7 +1075,7 @@ const blogPosts: BlogPost[] = [
         ]
       }
     ],
-    relatedSlugs: ["woven-apparel-manufacturer-usa", "low-moq-factory-sourcing", "apparel-sampling-approval-process", "apparel-compliance-checklist"],
+    relatedSlugs: ["low-moq-factory-sourcing", "apparel-sampling-approval-process", "apparel-compliance-checklist"],
     faqs: [
       {
         question: "What should I send a woven apparel manufacturer before asking for a quote?",
@@ -1093,7 +1094,8 @@ const blogPosts: BlogPost[] = [
       { label: "European Commission: Labelling and packaging / textile products", url: "https://trade.ec.europa.eu/access-to-markets/en/content/labelling-and-packaging" },
       { label: "U.S. FTC: Apparel and labeling", url: "https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling" },
       { label: "U.S. FTC: Clothes Captioning and Care Labeling Rule", url: "https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule" },
-      { label: "U.S. CPSC: Clothing FAQ and flammability standard", url: "https://www.cpsc.gov/FAQ/Clothing" }
+      { label: "U.S. CPSC: Clothing FAQ and flammability standard", url: "https://www.cpsc.gov/FAQ/Clothing" },
+      { label: "U.S. CPSC: Certificate filing dates and Foreign Trade Zone entries", url: "https://www.cpsc.gov/FAQ/eFiling-Frequently-Asked-Questions-FAQ" }
     ]
   },
 

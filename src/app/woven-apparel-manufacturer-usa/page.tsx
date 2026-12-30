@@ -94,7 +94,11 @@ export default function WovenApparelManufacturerUsaPage() {
           <p className="text-muted-foreground">
             For general wearing apparel destined for the U.S., agree on label artwork and a testing plan with your
             importer before approving samples. Include these decisions in the tech pack so the sample can be checked
-            against the same requirements as the production order.
+            against the same requirements as the production order. Use the{" "}
+            <Link className="font-medium underline" href="/blog/woven-apparel-tech-pack-checklist">
+              woven apparel tech pack checklist
+            </Link>{" "}
+            to record the testing decision and confirm who will supply any required certificate data.
           </p>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-muted-foreground">
             <li>
