@@ -982,7 +982,7 @@ const blogPosts: BlogPost[] = [
       { label: "European Commission: Textile apparel and the digital product passport", url: "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en" }
     ],
     relatedSlugs: ["eu-ecommerce-import-product-identifiers-apparel-2026", "eu-digital-product-passport-registry-textile-buyers-2026", "apparel-compliance-checklist", "how-to-choose-bangladesh-apparel-manufacturer"]
-  },,
+  },
 
   {
     slug: "woven-apparel-tech-pack-checklist",
