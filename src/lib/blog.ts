@@ -982,7 +982,121 @@ const blogPosts: BlogPost[] = [
       { label: "European Commission: Textile apparel and the digital product passport", url: "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en" }
     ],
     relatedSlugs: ["eu-ecommerce-import-product-identifiers-apparel-2026", "eu-digital-product-passport-registry-textile-buyers-2026", "apparel-compliance-checklist", "how-to-choose-bangladesh-apparel-manufacturer"]
+  },,
+
+  {
+    slug: "woven-apparel-tech-pack-checklist",
+    title: "Woven Apparel Tech Pack Checklist: What to Confirm Before Sampling",
+    excerpt: "A practical pre-sampling checklist for small woven-apparel orders: lock the construction, label data, testing needs and approval gates before requesting a final quote.",
+    category: "Sourcing",
+    readTime: "8 min read",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    heroImage: "/images/home/capability-woven.jpg",
+    heroAlt: "Woven apparel production",
+    imageCaption: "Existing SourceLoom site image; used as a general woven-apparel illustration, not as proof of a specific order or facility.",
+    supportPage: { label: "Discuss a woven apparel brief", href: "/inquiry" },
+    keywords: [
+      "woven apparel tech pack checklist",
+      "woven garment manufacturer",
+      "small order woven clothing",
+      "woven apparel sampling",
+      "apparel sourcing checklist"
+    ],
+    intro: "A woven garment can look simple while hiding costly decisions: fabric construction, shrinkage, seam details, closures, labels and testing all affect the sample and the landed cost. Give a manufacturer one controlled brief before sampling so a small order is quoted against the same product definition.",
+    takeaways: [
+      "Define the garment, fabric and construction before comparing quotes.",
+      "Separate confirmed requirements from items that still need a sample or lab result.",
+      "Keep destination-market label and safety checks in the brief without treating a supplier statement as compliance proof.",
+      "Approve a dated sample and measurement record before bulk fabric or production is released."
+    ],
+    sections: [
+      {
+        heading: "1. Lock the product definition",
+        paragraphs: [
+          "Start with one style number, product name and intended market. Add front and back flats, a measurement chart with tolerances, size range, colourways, order quantity by size and packing method. State whether the garment is a shirt, trouser, jacket, overshirt or another construction; "woven" alone is not enough to price the work.",
+          "Record the fabric composition, weight or target weight, weave or construction, finish, colour standard and whether the fabric is buyer-supplied or factory-sourced. If the fabric is not final, mark the field as provisional and ask for a revised quote after the swatch or lab result is approved."
+        ],
+        bullets: [
+          "Style number and revision date",
+          "Fabric composition, construction, weight and finish",
+          "Bill of materials: shell, lining, interlining, buttons, zip, labels and packaging",
+          "Measurement chart, tolerances and grading responsibility",
+          "Quantity by colour and size, with acceptable substitutions clearly identified"
+        ]
+      },
+      {
+        heading: "2. Add woven-specific construction notes",
+        paragraphs: [
+          "Woven sampling needs more than a sketch. Mark seam type, stitch details, seam allowance, topstitch width, reinforcement points, pocket construction, placket or fly sequence, collar and cuff shape, closures, button placement and any fusing or lining requirement. Show the inside where it changes manufacturing or inspection.",
+          "Ask the manufacturer to flag operations that change the quote or lead time, such as garment washing, special finishing, embroidery, print placement, metal trims or outsourced processes. A low unit price is not comparable if one quote excludes these operations."
+        ]
+      },
+      {
+        heading: "3. Put market checks beside the product data",
+        paragraphs: [
+          "For EU sales, textile products placed on the market must meet the applicable textile-labelling rules; confirm the fibre-composition and language requirements for the countries where the product will be sold. For U.S. sales, the FTC describes fibre content, country of origin and responsible-business identification rules, and its Care Labeling Rule requires care instructions for covered apparel.",
+          "Safety and documentation depend on the product and destination. For general-use apparel in U.S. commerce, CPSC points to the flammability standard in 16 CFR part 1610 and written General Certificates of Conformity based on testing or a reasonable testing program. Treat these as buyer-side checks to confirm with the responsible importer or compliance adviser, not as a claim that a factory certificate covers every style."
+        ],
+        bullets: [
+          "Destination countries and sales channel",
+          "Fibre-content, origin and care-label data owner",
+          "Required test plan and the style/colour/size sample covered by each result",
+          "Responsible importer or compliance contact",
+          "Documents to retain with the approved style file"
+        ]
+      },
+      {
+        heading: "4. Use a five-gate sample approval",
+        paragraphs: [
+          "For a small order, approve in stages so a missing detail is found before bulk material is committed. Gate 1 is the paper brief and quote. Gate 2 is fabric, trim and colour approval. Gate 3 is the first sample for construction and fit. Gate 4 is a revised or size-set sample with measurement results. Gate 5 is the pre-production sample and final packing or label review.",
+          "Write the decision, date, revision and open points after every gate. If a change affects measurements, fabric consumption, trims, testing or packaging, require the manufacturer to re-cost and re-date the affected line instead of relying on an old quote."
+        ],
+        bullets: [
+          "No bulk release while a critical fit, fabric or label point is open.",
+          "Keep photos and measurement tables tied to the same style revision.",
+          "Define who pays for re-sampling caused by a buyer change or a production error.",
+          "Record the accepted tolerance and the inspection method before production."
+        ]
+      },
+      {
+        heading: "5. Compare small-order quotes on the same worksheet",
+        paragraphs: [
+          "Ask each supplier to return the same fields: sample charge, sample lead time, unit price at each quantity, fabric minimum, colour minimum, trim minimum, testing cost, inspection arrangement, packing, freight basis, payment terms and quote validity. Separate one-time development costs from recurring unit costs.",
+          "Do not describe a quantity as "low MOQ" without writing the actual minimum by style, colour and fabric. A supplier may accept a small total order but require a larger fabric or trim minimum. If the first run is limited, ask whether colours can share fabric, whether a stock fabric is acceptable and what compromises that creates."
+        ]
+      },
+      {
+        heading: "A ready-to-send brief",
+        paragraphs: [
+          "Send the style number, destination, target quantity by colour and size, tech-pack revision, fabric and trim requirements, label data, testing questions, sample deadline and delivery window. Ask the manufacturer to return assumptions, exclusions, minimums and the next approval date in writing.",
+          "For a sourcing discussion, include the product type, fabric target, quantity, destination market and documentation needs in the inquiry. The final capability, price, lead time and documents should be confirmed for the particular brief."
+        ]
+      }
+    ],
+    relatedSlugs: ["woven-apparel-manufacturer-usa", "low-moq-factory-sourcing", "apparel-sampling-approval-process", "apparel-compliance-checklist"],
+    faqs: [
+      {
+        question: "What should I send a woven apparel manufacturer before asking for a quote?",
+        answer: "Send a style number, flats, measurement chart, fabric and trim details, quantity by colour and size, destination market, label requirements, sample deadline and any testing or inspection needs. Mark provisional fields clearly."
+      },
+      {
+        question: "Can a small woven apparel order use a low MOQ?",
+        answer: "Possibly, but check the minimum separately for the style, colour, fabric and trims. A small total order can still trigger a fabric or trim minimum, so ask for the actual quantity assumptions in the quote."
+      },
+      {
+        question: "Does a factory certificate prove my garment is compliant?",
+        answer: "Not by itself. Compliance depends on the product, destination, importer role, applicable rule and evidence for the specific style. Confirm the required tests, labels and documents with the responsible importer or adviser."
+      }
+    ],
+    sources: [
+      { label: "European Commission: Labelling and packaging / textile products", url: "https://trade.ec.europa.eu/access-to-markets/en/content/labelling-and-packaging" },
+      { label: "U.S. FTC: Apparel and labeling", url: "https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling" },
+      { label: "U.S. FTC: Clothes Captioning and Care Labeling Rule", url: "https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule" },
+      { label: "U.S. CPSC: Clothing FAQ and flammability standard", url: "https://www.cpsc.gov/FAQ/Clothing" }
+    ]
   },
+
 ];
 
 export function getBlogPosts() {
