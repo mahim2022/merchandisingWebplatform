@@ -156,17 +156,17 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "canada-indonesia-apparel-tariffs-2026",
-    title: "Canada’s new Indonesia tariff for apparel buyers",
-    excerpt: "Comparing knit or woven orders for Canada? Check the tariff line and origin evidence before adding a duty saving to your costing sheet.",
+    title: "Canada’s Indonesia tariff for apparel buyers: January 2027 rates",
+    excerpt: "Canada’s January tariff tables show lower Indonesia rates for some garments. Compare two outerwear items and check the rate before approving a quote.",
     category: "News",
     readTime: "2 min read",
     publishedAt: "2026-12-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2027-01-01",
     heroImage: "/images/home/capability-woven.jpg",
     heroAlt: "Woven apparel",
     supportPage: { label: "Plan a Canadian apparel order", href: "/usa-canada-apparel-sourcing" },
     keywords: ["Canada Indonesia apparel tariffs", "IDT", "Canadian apparel sourcing"],
-    intro: "The Canada–Indonesia Comprehensive Economic Partnership Agreement took effect on 1 December 2026. If a supplier has quoted duty-free delivery to Canada on that basis, ask which tariff item supports the quote. Canada’s December apparel tables still show positive Indonesia Tariff (IDT) rates on some lines.",
+    intro: "If you priced an Indonesian outerwear order for Canada in December, check the duty allowance again before approving the quote. Canada’s tariff schedule effective 1 January 2027 lists a lower Indonesia Tariff (IDT) rate for some garments. Two outerwear items now show 15.5%, down from 16.5% in December.",
     takeaways: [
       "Check each garment against the Canadian tariff schedule in force on the import date.",
       "Verify origin separately from the shipping address.",
@@ -174,10 +174,14 @@ const blogPosts: BlogPost[] = [
     ],
     sections: [
       {
-        heading: "Why the tariff line matters",
+        heading: "Two outerwear rates changed on 1 January 2027",
         paragraphs: [
-          "The customs notice describes broad duty relief. The December tables for both Chapter 61 and Chapter 62 include entries showing 16.5% under IDT. That figure applies to specific items only. Ask your broker to reconcile the exact entry with the notice before you approve the costing.",
-          "For example, a buyer comparing two outerwear quotes should ask for the fabric construction and fibre composition of each style. Start with Chapter 61 for knitted or crocheted garments and Chapter 62 for other apparel, including woven garments. Check the chapter notes and full item description before choosing a rate.",
+          "The Canada–Indonesia Comprehensive Economic Partnership Agreement took effect on 1 December 2026. Customs Notice 26-31 describes broad duty relief for qualifying imports, yet the December and January tables both list positive IDT rates for the items below. Ask your broker to reconcile the notice with the tariff item for your shipment before relying on a duty-free quote.",
+          "For a hypothetical C$10,000 value for duty, the change from 16.5% to 15.5% reduces the duty estimate from C$1,650 to C$1,550 if the listed IDT rate applies. That C$100 difference excludes taxes and other charges. Check the construction, fibre content and full tariff description for each style.",
+        ],
+        bullets: [
+          "6101.20.00 covers specified men’s or boys’ knitted or crocheted cotton outerwear.",
+          "6201.20.00 covers specified men’s or boys’ outerwear of wool or fine animal hair, other than knitted or crocheted garments.",
         ],
       },
       {
@@ -192,8 +196,11 @@ const blogPosts: BlogPost[] = [
     relatedSlugs: ["usa-canada-apparel-sourcing-guide", "knit-vs-woven-vs-denim"],
     sources: [
       { label: "CBSA Customs Notice 26-31", url: "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-31-eng.html" },
-      { label: "Canadian tariff, Chapter 61 - knitted or crocheted apparel", url: "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch61-eng.html" },
-      { label: "Canadian tariff, Chapter 62 - other apparel", url: "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch62-eng.html" },
+      { label: "CBSA Customs Notice 26-33, tariff effective 1 January 2027", url: "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-33-eng.html" },
+      { label: "January 2027 tariff, Chapter 61, item 6101.20.00", url: "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2027/html/00/ch61-eng.html" },
+      { label: "January 2027 tariff, Chapter 62, item 6201.20.00", url: "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2027/html/00/ch62-eng.html" },
+      { label: "December 2026 tariff, Chapter 61, item 6101.20.00", url: "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch61-eng.html" },
+      { label: "December 2026 tariff, Chapter 62, item 6201.20.00", url: "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch62-eng.html" },
     ],
   },
   {

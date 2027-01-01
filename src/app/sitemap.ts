@@ -39,7 +39,7 @@ const pages: { path: string; lastModified?: string }[] = [
     lastModified: "2027-01-01",
   },
   {
-    lastModified: "2026-12-16",
+    lastModified: "2027-01-01",
     path: "/usa-canada-apparel-sourcing",
   },
   {
