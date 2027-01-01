@@ -54,18 +54,20 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       type: "article",
       publishedTime: post.publishedAt,
       modifiedTime: post.updatedAt,
-      images: [
-        {
-          url: post.heroImage,
-          width: 1200,
-          height: 630,
-          alt: post.heroAlt,
-        },
-      ],
+      ...(post.heroImage && {
+        images: [
+          {
+            url: post.heroImage,
+            width: 1200,
+            height: 630,
+            alt: post.heroAlt,
+          },
+        ],
+      }),
     },
     twitter: {
       ...baseMetadata.twitter,
-      images: [post.heroImage],
+      ...(post.heroImage && { images: [post.heroImage] }),
     },
   };
 }
@@ -93,7 +95,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     "@type": "BlogPosting",
     headline: post.title,
     description: post.excerpt,
-    image: new URL(post.heroImage, siteUrl).toString(),
+    ...(post.heroImage && { image: new URL(post.heroImage, siteUrl).toString() }),
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,
     author: {
@@ -183,19 +185,21 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       <section className="mx-auto max-w-7xl px-6 py-10 lg:px-8 lg:py-14">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1.3fr)_minmax(280px,0.42fr)]">
           <article className="space-y-10">
-            <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
-              <div className="relative aspect-video overflow-hidden">
-                <Image
-                  src={post.heroImage}
-                  alt={post.heroAlt}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 60vw"
-                  className="object-cover"
-                  priority
-                />
+            {post.heroImage && (
+              <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
+                <div className="relative aspect-video overflow-hidden">
+                  <Image
+                    src={post.heroImage}
+                    alt={post.heroAlt ?? post.title}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 60vw"
+                    className="object-cover"
+                    priority
+                  />
+                </div>
+                {post.imageCaption && <p className="px-4 py-3 text-sm text-muted-foreground">{post.imageCaption}</p>}
               </div>
-              {post.imageCaption && <p className="px-4 py-3 text-sm text-muted-foreground">{post.imageCaption}</p>}
-            </div>
+            )}
 
             <div className="prose prose-neutral max-w-none">
               <p className="text-lg leading-8 text-muted-foreground">

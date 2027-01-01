@@ -264,6 +264,13 @@ export default function QualityPage() {
             NIST guide to lot acceptance sampling
           </a>.
         </p>
+        <p className="mb-6 max-w-3xl leading-7 text-muted-foreground">
+          Before releasing a shipment, use the{" "}
+          <Link className="font-medium underline" href="/blog/garment-inspection-report-checklist">
+            garment inspection report checklist
+          </Link>{" "}
+          to reconcile the defect counts, measurements and quantities against your order.
+        </p>
         <Card>
           <CardHeader>
             <CardTitle>Example defect criteria</CardTitle>

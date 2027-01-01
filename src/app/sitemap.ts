@@ -36,7 +36,7 @@ const pages: { path: string; lastModified?: string }[] = [
   },
   {
     path: "/quality",
-    lastModified: "2026-12-15",
+    lastModified: "2027-01-01",
   },
   {
     lastModified: "2026-12-16",

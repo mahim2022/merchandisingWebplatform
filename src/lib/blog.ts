@@ -18,8 +18,8 @@ export type BlogPost = {
   readTime: string;
   publishedAt: string;
   updatedAt: string;
-  heroImage: string;
-  heroAlt: string;
+  heroImage?: string;
+  heroAlt?: string;
   supportPage: {
     label: string;
     href: string;
@@ -35,6 +35,125 @@ export type BlogPost = {
 };
 
 const blogPosts: BlogPost[] = [
+  {
+    slug: "us-apparel-duty-checks-january-2027",
+    title: "US Apparel Imports: January 2027 Duty Checks for Four Origins",
+    excerpt: "Recheck US apparel quotes from Rwanda, South Africa, Nicaragua and Haiti before approving landed costs for January entries.",
+    category: "News",
+    readTime: "3 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    supportPage: { label: "Plan a US apparel order", href: "/usa-canada-apparel-sourcing" },
+    keywords: ["US apparel tariffs January 2027", "AGOA apparel eligibility", "Nicaragua apparel duties"],
+    intro: "If a January shipment was priced using December duty assumptions, ask your customs broker to check the entry date and the preference claimed for each style. A December 30, 2026 US proclamation changes eligibility for Rwanda and South Africa. A separate, previously scheduled duty increase affects certain goods from Nicaragua.",
+    takeaways: [
+      "Rwanda and South Africa lose African Growth and Opportunity Act (AGOA) beneficiary status on January 1, 2027.",
+      "For covered Nicaraguan goods, the additional Section 301 duty rises from zero to 10% on January 1.",
+      "The proclamation extends specified apparel provisions for eligible African countries and Haiti through December 31, 2028.",
+    ],
+    sections: [
+      {
+        heading: "Rwanda and South Africa lose AGOA eligibility",
+        paragraphs: [
+          "Remove the AGOA saving from the working estimate for a January entry from either country. Ask the broker to confirm the garment classification, origin and applicable duty before accepting a revised quote. A December purchase order or sailing date alone does not establish eligibility.",
+          "For other eligible countries, the regional apparel and third-country fabric programmes continue through December 31, 2028. Check the particular country, garment, fabric origin and any applicable limits. The extension does not restore eligibility for Rwanda or South Africa.",
+          "For Haiti, the proclamation separately extends the period for the apparel provision and percentage limits in Chapter 98, subchapter XX, US note 6(g)(i). Confirm the applicable provision and remaining allowance before budgeting for relief.",
+        ],
+      },
+      {
+        heading: "Nicaragua has a separate origin test",
+        paragraphs: [
+          "The US Trade Representative announced this phased increase in December 2025. The 2027 US tariff schedule lists the additional 10% under heading 9903.89.01 for covered Nicaraguan products subject to column 1 general rates. The duty applies to covered entries for consumption or withdrawals from warehouse for consumption from January 1, 2027.",
+          "Goods that originate under the Dominican Republic–Central America–United States Free Trade Agreement (CAFTA-DR) are excluded from this particular duty. Ask for the origin analysis and supporting records. A shipping address in Nicaragua does not establish whether a garment meets the agreement's rules.",
+          "Have the broker check the Chapter 98 exceptions and all other applicable duties separately. The 10% is an additional charge on covered goods, not a total landed duty rate.",
+        ],
+      },
+      {
+        heading: "What to send your broker before release",
+        paragraphs: [
+          "Match each cost line to a style, manufacturing origin, fibre composition, construction, customs value and expected entry date. Request a dated calculation showing the base duty, each additional charge and the evidence for any preference. For goods already in a bonded warehouse, include the planned withdrawal date.",
+        ],
+      },
+    ],
+    relatedSlugs: ["usa-canada-apparel-sourcing-guide", "knit-vs-woven-vs-denim"],
+    sources: [
+      { label: "White House proclamation, December 30, 2026, clauses 1–7", url: "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/" },
+      { label: "Proclamation annexes I and II, January 1, 2027 effective dates", url: "https://www.whitehouse.gov/wp-content/uploads/2026/12/2026AGOA.EndofYear.prc_.ANNEXES.pdf" },
+      { label: "USITC 2027 Basic Edition, Chapter 99, subchapter III, US note 29", url: "https://hts.usitc.gov/reststop/file?release=2027HTSBasic&filename=Chapter%2099" },
+      { label: "US Trade Representative, Nicaragua Section 301 notice, December 2025", url: "https://ustr.gov/sites/default/files/files/Press/Releases/2025/Nicaragua%20Section%20301%20Notice%20of%20Action%20FRN%2012-10-2025%20Signed.pdf" },
+    ],
+  },
+  {
+    slug: "garment-inspection-report-checklist",
+    title: "Garment Inspection Report Checklist for Buyers",
+    excerpt: "Check which garments the inspector sampled, reconcile AQL counts and decide what to hold before releasing a clothing order.",
+    category: "Production",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    supportPage: { label: "Plan garment quality inspections and sorting", href: "/quality" },
+    keywords: ["garment inspection report checklist", "apparel AQL inspection report", "final garment inspection"],
+    intro: "An inspection report says “Pass” for a sample of 80 shirts. Your order is for 1,200. Can you release it? Start by finding the quantity those 80 shirts represent. If the factory presented only the navy shirts, the result tells you nothing about the white shirts still on the sewing line.",
+    takeaways: [
+      "Match the inspected lot to the order and packing list before reading the verdict.",
+      "Identify whether the plan counts faulty garments or individual faults.",
+      "Resolve missing measurements and other open checks before signing a release.",
+    ],
+    sections: [
+      {
+        heading: "1. Match the report to the shipment",
+        paragraphs: [
+          "Suppose your purchase order lists 900 navy shirts and 300 white shirts. The report lists 900 navy shirts as the lot presented. The inspector drew 80 pieces from that lot. Agree how to inspect the 300 white shirts before releasing them. If you planned one inspection for the whole order, ask why the scope changed.",
+          "Compare the report with the packing list and the approved sample. Ask for the carton numbers and the method used to draw the sample. If the factory chose the pieces in advance, ask the inspector to explain how the selection met your plan.",
+        ],
+        bullets: [
+          "Order number, style, colour, size range, factory and inspection date",
+          "Quantity ordered, quantity presented, quantity packed and quantity sampled",
+          "Cartons selected, sample identifiers and any stock unavailable for inspection",
+          "Approved sample reference, measurement chart revision and defect definitions",
+        ],
+      },
+      {
+        heading: "2. Reconcile the AQL result with the photos",
+        paragraphs: [
+          "An acceptance quality limit (AQL) helps select a sampling plan. Ask for the standard and edition, inspection level, sampling method, sample size and acceptance and rejection numbers for each defect class. The AQL value alone cannot tell you how many pieces may fail.",
+          "In this example, the parties agreed to a single sample of 80 shirts. The plan counts garments with major faults. It accepts up to two such garments and rejects the lot at three. These numbers illustrate the decision only. Use the actual plan for your order.",
+        ],
+        bullets: [
+          "Shirt 14 has an open side seam and a broken button. Both are major faults under this example specification.",
+          "Shirt 37 has an open cuff seam, also classified as major.",
+          "The photos show three major faults on two shirts. The major-fault count passes this particular plan. If a third shirt has a major fault, the lot fails that check.",
+        ],
+        callout: "If your plan counts individual faults, use its own limits. When photos lack piece numbers, ask for a corrected report before accepting the count.",
+      },
+      {
+        heading: "3. Check the measurements separately",
+        paragraphs: [
+          "The buyer's size M chart specifies a half-chest width of 54 cm with a tolerance of 1 cm either way. The acceptable range is 53 to 55 cm. A reading of 52.5 cm falls outside it. Ask for the piece number, the measurement method and a photo showing the tape against the agreed points.",
+          "Check whether the chart applies before or after washing. Then ask how the inspector recorded the result under your plan. If the reading belongs to a third shirt and the specification treats it as a major fault in the same sample, the count rises to three. If measurements have a separate acceptance rule, apply that rule instead.",
+        ],
+      },
+      {
+        heading: "4. Record the release decision by lot",
+        paragraphs: [
+          "A passing sample can still contain faulty pieces. Ask how the factory repaired or replaced those pieces and how the inspector verified the work. Check labels, packing, required test reports and any open safety issues against the terms of your order.",
+          "For a failed lot, ask the supplier to identify the affected stock, document sorting or rework and arrange the agreed reinspection. Keep the original result with the new report. If only the navy lot qualifies for release, confirm that your order allows a split shipment and that the packing list identifies those cartons.",
+        ],
+        callout: "Example hold note — 900 navy shirts pending measurement review. Keep 300 white shirts separate until inspected. Send the numbered photos, corrected tally and revised packing list before booking collection.",
+      },
+      {
+        heading: "Before you request a production quote",
+        paragraphs: [
+          "Include the style, quantity by colour, measurement chart, defect criteria and delivery window in your sourcing brief. Ask the supplier to price the inspection, state who pays for repeat visits and identify who can authorise release.",
+        ],
+      },
+    ],
+    relatedSlugs: ["apparel-sampling-approval-process", "woven-apparel-tech-pack-checklist"],
+    sources: [
+      { label: "NIST Engineering Statistics Handbook, section 6.2.2, single and multiple sampling plans", url: "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc22.htm" },
+      { label: "J.Crew vendor quality manual, April 2023, appendix C, example buyer report", url: "https://www.jcrewimports.com/FileDownloads/2022/JCREW_VENDOR_QUALITY_MANAGEMENT_APRIL_2023.pdf#page=56" },
+    ],
+  },
   {
     slug: "canada-indonesia-apparel-tariffs-2026",
     title: "Canada’s new Indonesia tariff for apparel buyers",

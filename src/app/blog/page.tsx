@@ -113,16 +113,18 @@ export default function BlogPage() {
       <section className="mx-auto grid max-w-7xl gap-10 px-6 py-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(280px,0.55fr)] lg:px-8 lg:py-14">
         <div className="space-y-10">
           <Card className="overflow-hidden border-border">
-            <div className="relative aspect-video overflow-hidden">
-              <Image
-                src={featuredPost.heroImage}
-                alt={featuredPost.heroAlt}
-                fill
-                sizes="(max-width: 1024px) 100vw, 65vw"
-                className="object-cover"
-                priority
-              />
-            </div>
+            {featuredPost.heroImage && (
+              <div className="relative aspect-video overflow-hidden">
+                <Image
+                  src={featuredPost.heroImage}
+                  alt={featuredPost.heroAlt ?? featuredPost.title}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 65vw"
+                  className="object-cover"
+                  priority
+                />
+              </div>
+            )}
             <CardContent className="p-6 lg:p-8">
               <div className="mb-4 flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
                 <Badge variant="secondary">Featured Article</Badge>
@@ -161,16 +163,18 @@ export default function BlogPage() {
           <div className="space-y-6">
             {guides.slice(1).map((post) => (
               <Card key={post.slug} className="overflow-hidden border-border transition-shadow hover:shadow-md">
-                <div className="grid gap-0 md:grid-cols-[220px_minmax(0,1fr)]">
-                  <div className="relative min-h-45 overflow-hidden">
-                    <Image
-                      src={post.heroImage}
-                      alt={post.heroAlt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 220px"
-                      className="object-cover"
-                    />
-                  </div>
+                <div className={post.heroImage ? "grid gap-0 md:grid-cols-[220px_minmax(0,1fr)]" : "grid"}>
+                  {post.heroImage && (
+                    <div className="relative min-h-45 overflow-hidden">
+                      <Image
+                        src={post.heroImage}
+                        alt={post.heroAlt ?? post.title}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 220px"
+                        className="object-cover"
+                      />
+                    </div>
+                  )}
                   <CardContent className="p-6">
                     <div className="mb-3 flex flex-wrap items-center gap-3 text-xs font-medium uppercase tracking-wide text-muted-foreground">
                       <Badge variant="secondary">{post.category}</Badge>
