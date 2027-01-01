@@ -110,7 +110,7 @@ export default function BlogPage() {
         </section>
       )}
 
-      <section className="mx-auto grid max-w-7xl gap-10 px-6 py-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(280px,0.55fr)] lg:px-8 lg:py-14">
+      <section className="mx-auto grid grid-cols-1 max-w-7xl gap-10 px-6 py-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(280px,0.55fr)] lg:px-8 lg:py-14">
         <div className="space-y-10">
           <Card className="overflow-hidden border-border">
             {featuredPost.heroImage && (
@@ -149,11 +149,11 @@ export default function BlogPage() {
               <p className="max-w-3xl text-base leading-7 text-muted-foreground lg:text-lg">
                 {featuredPost.excerpt}
               </p>
-              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <CTAButton href={`/blog/${featuredPost.slug}`} size="sm">
                   Read the full article
                 </CTAButton>
-                <CTAButton href={featuredPost.supportPage.href} variant="outline" size="sm">
+                <CTAButton href={featuredPost.supportPage.href} variant="outline" size="sm" className="h-auto whitespace-normal py-2 text-center">
                   {featuredPost.supportPage.label}
                 </CTAButton>
               </div>
@@ -266,7 +266,7 @@ export default function BlogPage() {
               <p className="leading-6 text-muted-foreground">
                 Review fibre labels, factory documents and the evidence to request before approving production.
               </p>
-              <CTAButton href="/blog/european-apparel-sourcing-compliance-guide" size="sm" className="w-full">
+              <CTAButton href="/blog/european-apparel-sourcing-compliance-guide" size="sm" className="h-auto w-full whitespace-normal py-2 text-center">
                 EU compliance checklist
               </CTAButton>
             </CardContent>
