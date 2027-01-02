@@ -44,7 +44,7 @@ const pages: { path: string; lastModified?: string }[] = [
   },
   {
     path: "/woven-apparel-manufacturer-usa",
-    lastModified: "2026-12-30",
+    lastModified: "2027-01-02",
   },
   {
     path: "/wrap-bsci-compliant-factory",
