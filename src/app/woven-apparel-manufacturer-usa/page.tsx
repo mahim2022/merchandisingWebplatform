@@ -90,6 +90,25 @@ export default function WovenApparelManufacturerUsaPage() {
             <Link className="font-medium underline" href="/quality#final-inspection">final inspection</Link>.
           </p>
 
+          <h2 className="mb-4 mt-10">How to Compare OEM Woven Quotes</h2>
+          <p className="text-muted-foreground">
+            Ask each supplier to price the same product definition. Keep the style revision, fabric construction, quantity by colour and size,
+            sample checkpoints, inspection scope and delivery window in one comparison sheet. Separate confirmed details from assumptions that
+            still need a swatch, test result or sample approval.
+          </p>
+          <ul className="mt-4 list-disc space-y-2 pl-6 text-muted-foreground">
+            <li>Record the actual minimum by style, colour, fabric and trims, including any permitted substitutions.</li>
+            <li>Compare sample charges, development timing and the pre-production approval point separately from the bulk unit price.</li>
+            <li>Ask which construction, finish, label or packaging choice changes the price or lead time.</li>
+            <li>Define the inspection scope and the documents needed before shipment release.</li>
+          </ul>
+          <p className="mt-4 text-muted-foreground">
+            If a quote leaves one of these fields open, treat it as an unresolved assumption rather than comparing the unit prices alone.
+            Send the same brief through{" "}
+            <Link className="font-medium underline" href="/inquiry">Request a woven quote</Link>{" "}
+            so the proposed route can be assessed against the same requirements.
+          </p>
+
           <h2 className="mb-4 mt-10">U.S. Labels and Testing to Confirm Before Sampling</h2>
           <p className="text-muted-foreground">
             For general wearing apparel destined for the U.S., agree on label artwork and a testing plan with your
